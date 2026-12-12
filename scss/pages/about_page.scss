@@ -4,7 +4,6 @@
 @use '../common/mixins' as *;
 @use '../common/variables' as *;
 
-
 @use '../components/header';
 @use '../components/footer';
 
@@ -15,7 +14,7 @@ body {
 
             &__title {
                 @include hero(regular);
-                @include gradient-text($gradient-red-text)
+                @include gradient-text($gradient-red-text);
             }
 
             &__info {
@@ -27,7 +26,7 @@ body {
                     line-height: 30px;
                 }
 
-                &>*:not(:last-child) {
+                & > *:not(:last-child) {
                     margin-bottom: 20px;
                 }
             }
@@ -44,9 +43,6 @@ body {
                 gap: 60px;
             }
         }
-
-
-
 
         &__info {
             display: flex;
@@ -74,7 +70,7 @@ body {
                                 font-size: 36px;
                                 line-height: 44px;
 
-                                @include gradient-text($gradient-red-text)
+                                @include gradient-text($gradient-red-text);
                             }
                         }
 
@@ -84,12 +80,9 @@ body {
                             font-weight: 400;
                         }
                     }
-
                 }
             }
         }
-
-
 
         .team_photo {
             position: relative;
@@ -98,7 +91,7 @@ body {
                 width: 100%;
             }
 
-            h1 {
+            h2 {
                 padding-left: 63px;
                 position: absolute;
                 top: 50%;
@@ -111,12 +104,10 @@ body {
                 text-transform: uppercase;
                 color: white;
                 text-align: center;
-                text-shadow: 0px 15px 30px 0px rgba(40, 40, 86, 0.8);
+                text-shadow: 0 15px 30px 0 rgb(40 40 86 / 80%);
             }
         }
     }
-
-
 
     .slider_container {
         background-color: $grey-bg;
@@ -134,16 +125,30 @@ body {
                 color: $main-regular;
             }
 
-
             &__content {
                 width: 100%;
                 height: 110px;
-                display: grid;
-                grid-template-columns: repeat(4, 1fr);
-                gap: 40px;
+                overflow: hidden;
+            }
 
-                &>* {
-                    width: 100%;
+            &__track {
+                --visible-slides: 4;
+                --slides-gap: 40px;
+
+                height: 100%;
+                display: flex;
+                gap: var(--slides-gap);
+                transition: transform 0.6s ease;
+                touch-action: pan-y;
+
+                @media (prefers-reduced-motion: reduce) {
+                    transition: none;
+                }
+
+                // every logo takes an equal share of the row, minus the gaps between them
+                & > * {
+                    flex: 0 0 calc((100% - (var(--visible-slides) - 1) * var(--slides-gap)) / var(--visible-slides));
+                    min-width: 0;
                     height: 100%;
                     border-radius: 12px;
                     background-color: white;
@@ -153,168 +158,163 @@ body {
 
                     img {
                         height: 60px;
+                        max-width: 90%;
+                        object-fit: contain;
                     }
                 }
             }
-
 
             &__dots {
                 display: flex;
                 gap: 14px;
                 padding: 30px 0;
 
-                li {
+                .dot {
+                    @include button-reset;
+                    display: block;
                     width: 16px;
                     height: 16px;
                     border-radius: 50%;
                     background-color: rgba($active-regular, 0.2);
+                    @include ease-color-change;
+
+                    &:hover {
+                        background-color: rgba($active-regular, 0.5);
+                    }
 
                     &.active {
                         background-color: $active-regular;
                     }
                 }
-
-                &>:nth-child(n+4) {
-                    display: none;
-                }
             }
-
         }
     }
 
-
-
-
     @include breakpoint('desktop-hd') {
-        .textbox {
-            &__info {
-                width: 660px;
+        .about_us {
+            .textbox {
+                &__info {
+                    width: 660px;
+                }
+
+                &__layout_b {
+                    padding: 60px 180px;
+                }
             }
 
-            &__layout_b {
+            &__info {
                 padding: 60px 180px;
             }
         }
 
-        &__info {
-            padding: 60px 180px;
-        }
-
-        .achievements_slider {
+        // same specificity as the base rule, otherwise its 160px padding wins at every size
+        .slider_container .achievements_slider {
             padding: 0 60px;
         }
     }
 
     @include breakpoint('desktop-sd') {
-        .textbox {
-            &__info {
-                width: 480px;
+        .about_us {
+            .textbox {
+                &__info {
+                    width: 480px;
+                }
+
+                &__layout_b {
+                    padding: 60px;
+                }
             }
 
-            &__layout_b {
+            &__info {
                 padding: 60px;
             }
-        }
 
-        &__info {
-            padding: 60px;
-        }
-
-        .team_photo {
-            h1 {
-                font-size: 86px;
-                line-height: 105px;
+            .team_photo {
+                h2 {
+                    font-size: 86px;
+                    line-height: 105px;
+                }
             }
         }
     }
 
     @include breakpoint('tablet-hd') {
-        .textbox {
+        .about_us {
+            .textbox {
+                &__info {
+                    width: 100%;
+                }
+
+                &__layout_a {
+                    padding: 0;
+                }
+
+                &__layout_b {
+                    flex-direction: column;
+                    gap: 30px;
+                }
+            }
+
             &__info {
-                width: 100%;
-            }
-
-            &__layout_a {
-                padding: 0;
-            }
-
-            &__layout_b {
                 flex-direction: column;
-                gap: 30px;
+
+                aside {
+                    padding: 0;
+                }
+            }
+
+            .team_photo {
+                h2 {
+                    font-size: 46px;
+                    line-height: 56px;
+                }
             }
         }
 
-        &__info {
-            flex-direction: column;
-
-            aside {
-                padding: 0;
-            }
-        }
-
-        .team_photo {
-            h1 {
-                font-size: 46px;
-                line-height: 56px;
-            }
-        }
-
-        .achievements_slider {
+        .slider_container .achievements_slider {
             &__content {
                 height: 90px;
+            }
 
-                &>* {
-                    img {
-                        height: 40px;
-                    }
-                }
+            &__track > * img {
+                height: 40px;
             }
         }
     }
 
     @include breakpoint('tablet-sd') {
-        .textbox {
-            &__title {
-                @include hero(mobile);
+        .about_us {
+            .textbox {
+                &__title {
+                    @include hero(mobile);
+                }
+
+                &__layout_b {
+                    padding: 30px;
+                    padding-bottom: 60px;
+                }
             }
 
-            &__layout_b {
+            &__info {
                 padding: 30px;
-                padding-bottom: 60px;
+            }
+
+            .team_photo {
+                h2 {
+                    font-size: 36px;
+                    line-height: 44px;
+                    letter-spacing: 13px;
+                    padding-left: 13px;
+                }
             }
         }
 
-        &__info {
-            padding: 30px;
+        .slider_container .achievements_slider {
+            padding: 0 30px;
         }
 
-        .team_photo {
-            h1 {
-                font-size: 36px;
-                line-height: 44px;
-                letter-spacing: 13px;
-                padding-left: 13px;
-            }
-        }
-
-        .achievements_slider {
-            &__content {
-                grid-template-columns: 1fr;
-
-                &>* {
-                    display: none;
-                }
-
-                &> :first-child {
-                    display: flex;
-                }
-            }
-
-            &__dots {
-                &>:nth-child(n+4) {
-                    display: block;
-                }
-            }
+        .slider_container .achievements_slider__track {
+            --visible-slides: 1;
         }
     }
 }

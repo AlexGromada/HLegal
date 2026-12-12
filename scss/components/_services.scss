@@ -8,7 +8,7 @@
     padding: 60px 160px;
     padding-bottom: 0;
 
-    &>h3 {
+    & > h3 {
         @extend %h3-caps;
         display: inline-block;
         text-transform: uppercase;
@@ -62,7 +62,6 @@
                         color: $accent;
                     }
                 }
-
             }
 
             p {
@@ -71,7 +70,6 @@
             }
         }
     }
-
 
     @include breakpoint('desktop-hd') {
         padding: 60px;
@@ -82,7 +80,6 @@
         }
     }
 
-
     @include breakpoint('desktop-sd') {
         .services_list {
             width: 904px;
@@ -92,7 +89,6 @@
             }
         }
     }
-
 
     @include breakpoint('tablet-hd') {
         .services_list {
@@ -107,7 +103,6 @@
             }
         }
     }
-
 
     @include breakpoint('tablet-sd') {
         padding: 30px;

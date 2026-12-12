@@ -45,6 +45,11 @@
                 "en": "contact",
                 "uk": "контакти",
                 "es": "contacto"
+            },
+            "logo_link": {
+                "en": "HLegal — home page",
+                "uk": "HLegal — головна сторінка",
+                "es": "HLegal — página principal"
             }
         },
         "footer": {
@@ -64,14 +69,19 @@
                 "es": "0800 211 927"
             },
             "footer_email": {
-                "en": "contact@forstudy.space",
-                "uk": "contact@forstudy.space",
-                "es": "contacto@forstudy.space"
+                "en": "office@hlegal.example",
+                "uk": "office@hlegal.example",
+                "es": "office@hlegal.example"
             },
             "footer_copyright": {
-                "en": "© 2021 HLEGAL Law company, LLC",
-                "uk": "© 2021 Юридична компанія HLEGAL, ТОВ",
-                "es": "© 2021 Compañía Legal HLEGAL, LLC"
+                "en": "© 2025 HLEGAL Law company, LLC",
+                "uk": "© 2025 Юридична компанія HLEGAL, ТОВ",
+                "es": "© 2025 Compañía Legal HLEGAL, LLC"
+            },
+            "footer_disclaimer": {
+                "en": "Portfolio project, not affiliated with any real company.",
+                "uk": "Проєкт для портфоліо, не пов’язаний із жодною реальною компанією.",
+                "es": "Proyecto de portafolio, sin relación con ninguna empresa real."
             }
         },
         "publications": {
@@ -103,9 +113,9 @@
             },
             "publication_2_image": "../images/publications/gdpr.jpg",
             "publication_2_title": {
-                "en": "Penalty for the Good Corporation: what will happen to Google and others for violating the GDPR",
-                "uk": "Штраф для доброї корпорації: що буде з Google та іншими за порушення GDPR",
-                "es": "Multa para la Buena Corporación: qué pasará con Google y otros por violar el GDPR"
+                "en": "GDPR beyond the EU: what the €50 million fine against Google means for Ukrainian business",
+                "uk": "GDPR за межами ЄС: що штраф у €50 мільйонів для Google означає для українського бізнесу",
+                "es": "El RGPD fuera de la UE: qué significa la multa de 50 millones de euros a Google para las empresas ucranianas"
             },
             "publication_2_date": {
                 "en": "september 29",
@@ -113,9 +123,9 @@
                 "es": "29 de septiembre"
             },
             "publication_2_text": {
-                "en": "And why the recovery of 50 million euros could be a fateful precedent According to Mind.ua January 21 National Commission for Data Protection.",
-                "uk": "І чому відшкодування 50 мільйонів євро може стати фатальним прецедентом. За даними Mind.ua 21 січня Національна комісія з питань захисту даних.",
-                "es": "Y por qué la recuperación de 50 millones de euros podría ser un precedente fatal. Según Mind.ua, el 21 de enero la Comisión Nacional para la Protección de Datos."
+                "en": "On January 21, 2019, the French regulator CNIL fined Google €50 million. Why the case matters even for companies outside the EU…",
+                "uk": "21 січня 2019 року французький регулятор CNIL оштрафував Google на €50 мільйонів. Чому ця справа важлива навіть для компаній поза ЄС…",
+                "es": "El 21 de enero de 2019, el regulador francés CNIL multó a Google con 50 millones de euros. Por qué el caso importa también a empresas de fuera de la UE…"
             },
             "publication_3_image": "../images/publications/milennials.jpg",
             "publication_3_title": {
@@ -342,9 +352,9 @@
                 "es": "Protección del negocio y propiedad intelectual"
             },
             "service_business_protection_text": {
-                "en": "And all the other time he will work on new diverse projects, so he will definitely not stop in professional development. One way or another, all Axon Partners will work for you instead of a corporate lawyer.",
-                "uk": "Весь інший час він працюватиме над новими проєктами, тож точно не зупиниться в професійному розвитку. В будь-якому випадку всі Axon Partners працюватимуть за вас замість корпоративного юриста.",
-                "es": "Y todo el tiempo restante trabajará en nuevos proyectos diversos, por lo que definitivamente no se detendrá en el desarrollo profesional. De una forma u otra, todos los Axon Partners trabajarán para usted en lugar de un abogado corporativo."
+                "en": "And all the other time he will work on new diverse projects, so he will definitely not stop in professional development. One way or another, all HLegal partners will work for you instead of a corporate lawyer.",
+                "uk": "Весь інший час він працюватиме над новими проєктами, тож точно не зупиниться в професійному розвитку. В будь-якому випадку всі партнери HLegal працюватимуть за вас замість корпоративного юриста.",
+                "es": "Y todo el tiempo restante trabajará en nuevos proyectos diversos, por lo que definitivamente no se detendrá en el desarrollo profesional. De una forma u otra, todos los socios de HLegal trabajarán para usted en lugar de un abogado corporativo."
             },
             "service_judicial_representation": {
                 "en": "Judicial representation",
@@ -388,6 +398,16 @@
                 "uk": "Електронна пошта",
                 "es": "Correo electrónico"
             },
+            "close_form_btn": {
+                "en": "Close form",
+                "uk": "Закрити форму",
+                "es": "Cerrar formulario"
+            },
+            "contact_required": {
+                "en": "Please leave a phone number or an email so we can answer you",
+                "uk": "Залиште, будь ласка, телефон або email, щоб ми могли вам відповісти",
+                "es": "Deje un teléfono o un correo electrónico para que podamos responderle"
+            },
             "form_submit": {
                 "en": "Send message",
                 "uk": "Надіслати повідомлення",
@@ -397,6 +417,11 @@
     },
     "pages": {
         "homepage": {
+            "document_title": {
+                "en": "Home",
+                "uk": "Головна",
+                "es": "Inicio"
+            },
             "slogan": {
                 "en": "your legal solutions provider",
                 "uk": "ваш юридичний провайдер",
@@ -480,23 +505,39 @@
                 "uk": "Команда >",
                 "es": "Equipo >"
             },
-            "slider_title": {
-                "en": "We are used to taking responsibility and always guarantee honest, timely assistance — even in situations where most are powerless.",
-                "uk": "Ми звикли брати відповідальність і завжди гарантуємо чесну, своєчасну допомогу — навіть у ситуаціях, де більшість безсила.",
-                "es": "Estamos acostumbrados a asumir la responsabilidad y siempre garantizamos asistencia honesta y oportuna, incluso en situaciones donde la mayoría está indefensa."
-            },
-            "slider_name": {
-                "en": "Oleksandr Oleksandrovskiy",
-                "uk": "Олександр Олександровський",
-                "es": "Oleksandr Oleksandrovskiy"
-            },
-            "slider_role": {
-                "en": "Managing Partner",
-                "uk": "Генеральний партнер",
-                "es": "Socio gerente"
-            }
+            "team_slider": [
+                {
+                    "member": "olexander_olexandrovsky",
+                    "quote": {
+                        "en": "We are used to taking responsibility and always guarantee honest, timely assistance — even in situations where most are powerless.",
+                        "uk": "Ми звикли брати відповідальність і завжди гарантуємо чесну, своєчасну допомогу — навіть у ситуаціях, де більшість безсила.",
+                        "es": "Estamos acostumbrados a asumir la responsabilidad y siempre garantizamos asistencia honesta y oportuna, incluso en situaciones donde la mayoría está indefensa."
+                    }
+                },
+                {
+                    "member": "oksana_kobzar",
+                    "quote": {
+                        "en": "Cargo crosses borders in days, so disputes shouldn’t take years. We find the shortest legal route for your goods and your money.",
+                        "uk": "Вантаж перетинає кордони за лічені дні, тож спори не повинні тривати роками. Ми знаходимо найкоротший юридичний шлях для ваших товарів і грошей.",
+                        "es": "La carga cruza fronteras en días, así que las disputas no deberían durar años. Encontramos la vía legal más corta para sus mercancías y su dinero."
+                    }
+                },
+                {
+                    "member": "evgeny_patrikov",
+                    "quote": {
+                        "en": "A strong case is built long before the courtroom. We prepare every dispute as if it will go to trial, which is why most of them never have to.",
+                        "uk": "Сильна позиція будується задовго до зали суду. Ми готуємо кожен спір так, ніби він дійде до суду, тому більшість із них туди так і не доходить.",
+                        "es": "Un caso sólido se construye mucho antes de llegar a la sala. Preparamos cada disputa como si fuera a juicio, y por eso la mayoría nunca llega a él."
+                    }
+                }
+            ]
         },
         "services": {
+            "document_title": {
+                "en": "Services",
+                "uk": "Послуги",
+                "es": "Servicios"
+            },
             "page_title": {
                 "en": "services",
                 "uk": "послуги",
@@ -504,6 +545,11 @@
             }
         },
         "service_entry": {
+            "document_title": {
+                "en": "Service",
+                "uk": "Послуга",
+                "es": "Servicio"
+            },
             "page_title": {
                 "en": "services",
                 "uk": "послуги",
@@ -759,9 +805,9 @@
                     "es": "Protección del negocio y propiedad intelectual"
                 },
                 "service_description1": {
-                    "en": "And all the other time they will work on new diverse projects, so they will definitely not stop in professional development. One way or another, all Axon Partners will work for you instead of a corporate lawyer.",
-                    "uk": "А решту часу вони працюватимуть над новими різноманітними проєктами, тому точно не зупиняться в професійному розвитку. У будь-якому випадку вся команда Axon Partners працює для вас, а не просто корпоративний юрист.",
-                    "es": "Y durante el resto del tiempo trabajarán en nuevos proyectos diversos, por lo que no detendrán su desarrollo profesional. De cualquier modo, todo el equipo de Axon Partners trabaja para usted, no solo un abogado corporativo."
+                    "en": "And all the other time they will work on new diverse projects, so they will definitely not stop in professional development. One way or another, all HLegal partners will work for you instead of a corporate lawyer.",
+                    "uk": "А решту часу вони працюватимуть над новими різноманітними проєктами, тому точно не зупиняться в професійному розвитку. У будь-якому випадку вся команда HLegal працює для вас, а не просто корпоративний юрист.",
+                    "es": "Y durante el resto del tiempo trabajarán en nuevos proyectos diversos, por lo que no detendrán su desarrollo profesional. De cualquier modo, todo el equipo de HLegal trabaja para usted, no solo un abogado corporativo."
                 },
                 "service_description2": {
                     "en": "We provide legal support to protect your assets, brand, and innovations from unfair competition, infringement, and legal risks.",
@@ -869,18 +915,23 @@
             }
         },
         "publications": {
+            "document_title": {
+                "en": "Publications",
+                "uk": "Публікації",
+                "es": "Publicaciones"
+            },
             "page_title": {
                 "en": "publications",
                 "uk": "публікації",
                 "es": "publicaciones"
             },
             "show_more_button": {
-                "en": "More publication",
+                "en": "More publications",
                 "uk": "Більше публікацій",
                 "es": "Más publicaciones"
             },
             "show_less_button": {
-                "en": "Less publication",
+                "en": "Fewer publications",
                 "uk": "Менше публікацій",
                 "es": "Menos publicaciones"
             },
@@ -896,6 +947,11 @@
             }
         },
         "publication_entry": {
+            "document_title": {
+                "en": "Publication",
+                "uk": "Публікація",
+                "es": "Publicación"
+            },
             "page_title": {
                 "en": "publications",
                 "uk": "публікації",
@@ -978,9 +1034,9 @@
             "gdpr": {
                 "header_image": "../images/publication_page/gdpr.jpg",
                 "title": {
-                    "en": "Penalty for the Good Corporation: what will happen to Google and others for violating the GDPR",
-                    "uk": "Штраф для «доброго» корпорації: що чекає на Google та інших за порушення GDPR",
-                    "es": "Multa para la buena corporación: qué pasará con Google y otros por violar el GDPR"
+                    "en": "GDPR beyond the EU: what the €50 million fine against Google means for Ukrainian business",
+                    "uk": "GDPR за межами ЄС: що штраф у €50 мільйонів для Google означає для українського бізнесу",
+                    "es": "El RGPD fuera de la UE: qué significa la multa de 50 millones de euros a Google para las empresas ucranianas"
                 },
                 "date": {
                     "en": "September 29",
@@ -988,39 +1044,39 @@
                     "es": "29 de septiembre"
                 },
                 "article_text_part1": {
-                    "en": "On January 21, the French National Data Protection Commission (CNIL) announced on its website that it had fined Google for violating the EU's General Data Protection Regulation (GDPR). It took six months for the EU countries to make a quality level-up in the amount of fines for non-compliance with this standard. Prior to that, the fine was mainly € 20,000-30,000, with the largest fine amounting to € 400,000 and related to a hospital in Portugal. But this precedent is interesting not so much the amount of the fine as the rigidity of the regulator's approaches. Denis Beregovyi, Axon Partners, explains why, especially for Mind.",
-                    "uk": "21 січня Французька національна комісія з захисту даних (CNIL) повідомила на своєму веб-сайті, що оштрафувала Google за порушення Загального регламенту захисту даних ЄС (GDPR). Після набуття чинності регламенту пройшло шість місяців, перш ніж країни ЄС збільшили розміри штрафів за невідповідність цьому стандарту. Раніше штрафи переважно становили €20 000–30 000, а найбільший штраф у розмірі €400 000 стосувався лікарні в Португалії. Однак цей прецедент цікавий не стільки розміром штрафу, скільки жорсткістю підходів регулятора. Денис Береговий з Axon Partners пояснює, чому, особливо для Mind.",
-                    "es": "El 21 de enero, la Comisión Nacional de Protección de Datos de Francia (CNIL) anunció en su sitio web que había multado a Google por violar el Reglamento General de Protección de Datos (GDPR) de la UE. Pasaron seis meses para que los países de la UE aumentaran significativamente el importe de las multas por incumplimiento de esta norma. Antes de eso, la multa era principalmente de €20 000–30 000, siendo la multa más alta de €400 000 y relacionada con un hospital en Portugal. Pero este precedente es interesante no tanto por la cuantía de la multa como por la rigurosidad de los enfoques del regulador. Denis Beregovyi, de Axon Partners, explica por qué, especialmente para Mind."
+                    "en": "On January 21, 2019, the French data protection authority CNIL fined Google €50 million for breaching the EU General Data Protection Regulation (GDPR). It was the first fine of that size under the regulation: until then, the largest penalties had been in the hundreds of thousands of euros. For Ukrainian companies, the case is a useful reminder that the GDPR is not limited to businesses registered in the EU. If you sell to Europeans or track how they use your website or app, these rules may already apply to you.",
+                    "uk": "21 січня 2019 року французький регулятор у сфері захисту даних CNIL оштрафував Google на €50 мільйонів за порушення Загального регламенту ЄС про захист даних (GDPR). Це був перший штраф такого розміру за цим регламентом: доти найбільші штрафи сягали лише сотень тисяч євро. Для українських компаній ця справа — корисне нагадування, що дія GDPR не обмежується бізнесом, зареєстрованим у ЄС. Якщо ви продаєте європейцям або відстежуєте, як вони користуються вашим сайтом чи застосунком, ці правила, можливо, вже стосуються і вас.",
+                    "es": "El 21 de enero de 2019, la autoridad francesa de protección de datos, la CNIL, impuso a Google una multa de 50 millones de euros por infringir el Reglamento General de Protección de Datos de la UE (RGPD). Fue la primera multa de esa magnitud en aplicación del reglamento: hasta entonces, las sanciones más altas no pasaban de cientos de miles de euros. Para las empresas ucranianas, el caso es un buen recordatorio de que el RGPD no se limita a las empresas registradas en la UE. Si vendes a europeos o analizas cómo usan tu sitio web o tu aplicación, es posible que estas normas ya te afecten."
                 },
                 "article_text_part2": {
-                    "en": "For what? The group complaints against Google arrived at CNIL on the same day that the GDPR came into force. The complainants reported that Google processed users' personal data without due cause, in particular to create personalized advertising offers.",
-                    "uk": "За що? Групові скарги на Google надійшли до CNIL у той самий день, коли набув чинності GDPR. Скаржники повідомили, що Google обробляв персональні дані користувачів без обґрунтованих підстав, зокрема для створення персоналізованих рекламних пропозицій.",
-                    "es": "¿Por qué? Las denuncias colectivas contra Google llegaron a la CNIL el mismo día en que entró en vigor el GDPR. Los demandantes informaron que Google procesaba datos personales de los usuarios sin causa justificada, en particular para crear ofertas publicitarias personalizadas."
+                    "en": "What happened? On May 25 and 28, 2018, just as the GDPR came into force, two privacy organizations, noyb and La Quadrature du Net, filed complaints on behalf of thousands of users. They argued that Android users had no real choice: to use their phones, they had to accept the way Google processed their data, including for personalized advertising.",
+                    "uk": "Що сталося? 25 і 28 травня 2018 року, одразу після набуття чинності GDPR, дві правозахисні організації — noyb і La Quadrature du Net — подали скарги від імені тисяч користувачів. Вони стверджували, що власники Android-смартфонів не мали реального вибору: щоб користуватися телефоном, доводилося погодитися з тим, як Google обробляє їхні дані, зокрема для персоналізованої реклами.",
+                    "es": "¿Qué pasó? El 25 y el 28 de mayo de 2018, justo cuando el RGPD entró en vigor, dos organizaciones de defensa de la privacidad, noyb y La Quadrature du Net, presentaron reclamaciones en nombre de miles de usuarios. Alegaban que los usuarios de Android no tenían una elección real: para usar su teléfono, debían aceptar la forma en que Google trataba sus datos, también con fines de publicidad personalizada."
                 },
                 "side_note": {
-                    "en": "To the attention of Ukrainian security officers: the inspection was conducted online, without searches, without seizure of servers or other visible interference for business. And so it was possible.",
-                    "uk": "До уваги українських правоохоронців: перевірка проводилася онлайн, без обшуків, без вилучення серверів та іншого видимого втручання в бізнес. І так це було можливо.",
-                    "es": "Para atención de los oficiales de seguridad ucranianos: la inspección se realizó en línea, sin registros, sin incautación de servidores ni otra interferencia visible en el negocio. Y así fue posible."
+                    "en": "The CNIL did not search any offices or seize any servers. Its inspectors simply went through the Android setup the way an ordinary user would and recorded what they saw.",
+                    "uk": "CNIL не проводила обшуків і не вилучала серверів. Інспектори просто пройшли налаштування Android так, як це зробив би звичайний користувач, і зафіксували побачене.",
+                    "es": "La CNIL no registró oficinas ni incautó servidores. Sus inspectores simplemente recorrieron la configuración de Android como lo haría cualquier usuario y documentaron lo que vieron."
                 },
                 "key_issues": {
-                    "en": "According to the results of CNIL inspections revealed violations of two requirements of the GDPR:",
-                    "uk": "За результатами перевірок CNIL було виявлено порушення двох вимог GDPR:",
-                    "es": "Según los resultados de las inspecciones de la CNIL, se revelaron violaciones de dos requisitos del GDPR:"
+                    "en": "The regulator found two main violations:",
+                    "uk": "Регулятор виявив два основні порушення:",
+                    "es": "El regulador detectó dos infracciones principales:"
                 },
                 "key_issues__element1": {
-                    "en": "Transparency and awareness of users about the processing of personal data.",
-                    "uk": "Прозорість та обізнаність користувачів щодо обробки персональних даних.",
-                    "es": "Transparencia y concienciación de los usuarios sobre el tratamiento de datos personales."
+                    "en": "Lack of transparency: information about how the data was used was spread across several documents, and users needed up to five or six clicks to find it.",
+                    "uk": "Недостатня прозорість: інформація про використання даних була розпорошена між кількома документами, і щоб її знайти, користувачу доводилося зробити до п’яти-шести кліків.",
+                    "es": "Falta de transparencia: la información sobre el uso de los datos estaba repartida en varios documentos y el usuario necesitaba hasta cinco o seis clics para encontrarla."
                 },
                 "key_issues__element2": {
-                    "en": "Lack of proper user consent for the processing of personal data for the purpose of personalizing advertising.",
-                    "uk": "Відсутність належної згоди користувача на обробку персональних даних з метою персоналізації реклами.",
-                    "es": "Falta de consentimiento adecuado del usuario para el tratamiento de datos personales con fines de personalización publicitaria."
+                    "en": "No valid consent for personalized advertising: the consent was neither specific nor unambiguous, and the relevant box was ticked in advance.",
+                    "uk": "Відсутність дійсної згоди на персоналізовану рекламу: згода не була ні конкретною, ні однозначною, а відповідну позначку було встановлено заздалегідь.",
+                    "es": "Ausencia de un consentimiento válido para la publicidad personalizada: el consentimiento no era ni específico ni inequívoco, y la casilla correspondiente venía marcada de antemano."
                 },
                 "article_text_part3": {
-                    "en": "In the case of personalization of advertising, Google was sure to obtain the consent of users, because, firstly, when creating Google accounts, the user agrees to the Privacy Policy, and secondly, Google has a section “Ads personalization”, where you can disable this feature.",
-                    "uk": "У випадку персоналізації реклами Google був упевнений, що отримав згоду користувачів, оскільки, по-перше, при створенні облікового запису Google користувач погоджується з Політикою конфіденційності, а по-друге, Google має розділ «Персоналізація реклами», де цю функцію можна вимкнути.",
-                    "es": "En el caso de la personalización de anuncios, Google estaba seguro de contar con el consentimiento de los usuarios, porque, en primer lugar, al crear una cuenta de Google, el usuario acepta la Política de privacidad, y en segundo lugar, Google dispone de la sección «Personalización de anuncios», donde se puede desactivar esta función."
+                    "en": "Google believed it had the users' consent. When creating an account, people accepted the Terms of Service and the Privacy Policy, and the account settings let them switch ad personalization off at any time.",
+                    "uk": "Google вважав, що має згоду користувачів. Створюючи обліковий запис, люди приймали Умови використання та Політику конфіденційності, а в налаштуваннях облікового запису персоналізацію реклами можна будь-коли вимкнути.",
+                    "es": "Google creía contar con el consentimiento de los usuarios. Al crear una cuenta, las personas aceptaban las Condiciones de servicio y la Política de privacidad, y en la configuración de la cuenta podían desactivar la personalización de anuncios en cualquier momento."
                 },
                 "context_image": "../images/publication_page/gdpr_context.jpg",
                 "context_text": {
@@ -1029,24 +1085,24 @@
                     "es": "Así es como se ve la ventana de configuración de personalización de anuncios en tu cuenta de Google"
                 },
                 "article_text_part4": {
-                    "en": "However, CNIL does not think so, because the information about the personalization of advertising is not clear enough to users. As an example, the Commission claims that the relevant Personalization window does not contain information on the full range of Google services that collect and process personal data for this purpose (YouTube, Google search, Play Store, Google pictures, Gmail, etc.). ), and therefore, the user cannot realize to what extent the data is used and how exactly they can be combined.",
-                    "uk": "Однак CNIL так не вважає, оскільки інформація про персоналізацію реклами недостатньо зрозуміла для користувачів. Наприклад, Комісія стверджує, що відповідне вікно «Персоналізація» не містить інформації про повний перелік сервісів Google, які збирають та обробляють персональні дані для цієї мети (YouTube, пошук Google, Play Store, Google Фото, Gmail тощо), і тому користувач не може усвідомити, в якій мірі дані використовуються та як саме їх можна поєднувати.",
-                    "es": "Sin embargo, la CNIL no lo cree así, porque la información sobre la personalización de anuncios no es lo suficientemente clara para los usuarios. Como ejemplo, la Comisión afirma que la ventana de Personalización relevante no contiene información sobre toda la gama de servicios de Google que recopilan y procesan datos personales para este propósito (YouTube, búsqueda de Google, Play Store, Google Fotos, Gmail, etc.), y por lo tanto, el usuario no puede comprender hasta qué punto se utilizan los datos y cómo exactamente se pueden combinar."
+                    "en": "The CNIL disagreed. Accepting everything at once is not the same as agreeing to each specific purpose, and a setting that is switched on by default and hidden behind a “More options” button is not a clear choice. Users also could not see how many services, from Search and YouTube to Maps and the Play Store, fed data into the same advertising profile. Google appealed, but in June 2020 France's highest administrative court, the Conseil d'État, upheld the fine.",
+                    "uk": "CNIL з цим не погодилася. Погодитися з усім одразу — не те саме, що погодитися з кожною конкретною метою, а налаштування, увімкнене за замовчуванням і сховане за кнопкою «Більше варіантів», не є чітким вибором. Крім того, користувачі не бачили, скільки сервісів — від Пошуку та YouTube до Карт і Play Store — передають дані до одного рекламного профілю. Google оскаржив рішення, але в червні 2020 року найвищий адміністративний суд Франції, Державна рада, залишив штраф у силі.",
+                    "es": "La CNIL no estuvo de acuerdo. Aceptarlo todo de una vez no equivale a consentir cada finalidad concreta, y un ajuste activado por defecto y escondido tras el botón «Más opciones» no es una elección clara. Además, los usuarios no podían ver cuántos servicios, desde el Buscador y YouTube hasta Maps y Play Store, alimentaban un mismo perfil publicitario. Google recurrió, pero en junio de 2020 el más alto tribunal administrativo de Francia, el Consejo de Estado, confirmó la multa."
                 },
                 "conclusion": {
-                    "en": "So, let's walk through the text of the CNIL decision",
-                    "uk": "Отже, давайте пройдемося текстом рішення CNIL",
-                    "es": "Así que reparemos en el texto de la decisión de la CNIL"
+                    "en": "So what should a Ukrainian company take away from this?",
+                    "uk": "Що ж із цього варто винести українській компанії?",
+                    "es": "¿Qué debería sacar en claro de todo esto una empresa ucraniana?"
                 },
                 "article_text_part5": {
-                    "en": "Why France and not Ireland. Google operates in Europe through a legal entity in Ireland. But the case was not initiated by the Irish, but by the French regulator. This is why it happened.",
-                    "uk": "Чому Франція, а не Ірландія. Google діє в Європі через юридичну особу в Ірландії. Але справа була ініційована не ірландцями, а французьким регулятором. Ось чому це сталося.",
-                    "es": "Por qué Francia y no Irlanda. Google opera en Europa a través de una entidad legal en Irlanda. Pero el caso no fue iniciado por los irlandeses, sino por el regulador francés. Por eso sucedió."
+                    "en": "First, check whether the GDPR applies to you. Under Article 3, it covers companies outside the EU that offer goods or services to people in the EU or monitor their behavior there. An online store that ships to Poland, a mobile app with users in Germany or a service that sets analytics cookies for European visitors can all fall within its scope.",
+                    "uk": "По-перше, перевірте, чи поширюється на вас GDPR. Згідно зі статтею 3, він охоплює компанії за межами ЄС, які пропонують товари чи послуги людям у ЄС або відстежують їхню поведінку там. Інтернет-магазин із доставкою до Польщі, мобільний застосунок із користувачами в Німеччині чи сервіс з аналітичними cookie для європейських відвідувачів — усі вони можуть підпадати під його дію.",
+                    "es": "En primer lugar, comprueba si el RGPD se te aplica. Según su artículo 3, abarca a las empresas de fuera de la UE que ofrecen bienes o servicios a personas en la UE o controlan su comportamiento allí. Una tienda en línea con envíos a Polonia, una aplicación móvil con usuarios en Alemania o un servicio con cookies analíticas para visitantes europeos pueden entrar en su ámbito."
                 },
                 "article_text_part6": {
-                    "en": "If data processing decisions are taken anywhere outside the EU, there is a one-stop mechanism - where the complaint is received, the body considers it. Because Google's data processing center is located in the United States and the complaint was first received in France, CNIL considered it.",
-                    "uk": "Якщо рішення щодо обробки даних приймаються будь-де за межами ЄС, діє механізм єдиного вікна — там, де надходить скарга, орган її розглядає. Оскільки центр обробки даних Google розташований у Сполучених Штатах і скарга була спочатку отримана у Франції, саме CNIL її розглянула.",
-                    "es": "Si las decisiones sobre el tratamiento de datos se toman fuera de la UE, existe un mecanismo de ventanilla única: donde se recibe la denuncia, el organismo la examina. Dado que el centro de procesamiento de datos de Google está ubicado en Estados Unidos y la denuncia se recibió primero en Francia, la CNIL la consideró."
+                    "en": "Second, review your interfaces, not just your documents. Explain in plain words what data you collect and why, ask for consent separately for each purpose and leave the boxes unticked. Finally, companies outside the EU that fall under the GDPR usually have to appoint a representative in the EU. Fines can reach €20 million or 4% of worldwide annual turnover, whichever is higher, so fixing these things in advance is far cheaper.",
+                    "uk": "По-друге, перевіряйте не лише документи, а й інтерфейси. Простими словами поясніть, які дані ви збираєте і навіщо, просіть згоду окремо для кожної мети й не ставте позначки заздалегідь. Нарешті, компаніям поза ЄС, на які поширюється GDPR, зазвичай потрібно призначити представника в ЄС. Штрафи можуть сягати €20 мільйонів або 4% світового річного обороту — залежно від того, що більше, — тож виправити все заздалегідь значно дешевше.",
+                    "es": "En segundo lugar, revisa tus interfaces, no solo tus documentos. Explica con palabras sencillas qué datos recoges y para qué, pide el consentimiento por separado para cada finalidad y deja las casillas sin marcar. Por último, las empresas de fuera de la UE sujetas al RGPD normalmente deben designar un representante en la UE. Las multas pueden alcanzar los 20 millones de euros o el 4 % de la facturación anual mundial, la cifra que sea mayor, así que sale mucho más barato corregirlo con antelación."
                 }
             },
             "millennials": {
@@ -1791,6 +1847,11 @@
             }
         },
         "contact": {
+            "document_title": {
+                "en": "Contacts",
+                "uk": "Контакти",
+                "es": "Contactos"
+            },
             "page_title": {
                 "en": "contact",
                 "uk": "контакти",
@@ -1803,6 +1864,11 @@
             }
         },
         "team": {
+            "document_title": {
+                "en": "Team",
+                "uk": "Команда",
+                "es": "Equipo"
+            },
             "page_title": {
                 "en": "team",
                 "uk": "команда",
@@ -1816,7 +1882,7 @@
             "member1_name": {
                 "en": "Olexander Olexandrovsky",
                 "uk": "Олександр Олександровський",
-                "es": "Olexander Oexandrovsky"
+                "es": "Olexander Olexandrovsky"
             },
             "member1_position": {
                 "en": "Managing partner",
@@ -1861,7 +1927,7 @@
             "member5_position": {
                 "en": "Equity partner, Attorney-at-law",
                 "uk": "Партнер з часткою, адвокат",
-                "es": "Socio con participación, abogado"
+                "es": "Socia con participación, abogada"
             },
             "member6_name": {
                 "en": "Julia Wovk",
@@ -1875,21 +1941,26 @@
             }
         },
         "team_entry": {
+            "document_title": {
+                "en": "Team member",
+                "uk": "Член команди",
+                "es": "Miembro del equipo"
+            },
             "olexander_olexandrovsky": {
                 "photo": "../images/team/olexander_olexandrovsky.jpg",
                 "name": {
                     "en": "Olexander Olexandrovsky",
                     "uk": "Олександр Олександровський",
-                    "es": "Olexander Oexandrovsky"
+                    "es": "Olexander Olexandrovsky"
                 },
                 "role": {
                     "en": "Managing partner",
                     "uk": "Керуючий партнер",
                     "es": "Socio director"
                 },
-                "email_link": "mailto:olexander@forstudy.space",
-                "email_text": "olexander@forstudy.space",
-                "linked_in": "https://www.linkedin.com/in/olexander-olexandrovsky",
+                "email_link": "mailto:olexander@hlegal.example",
+                "email_text": "olexander@hlegal.example",
+                "linked_in": "https://www.linkedin.com/",
                 "bio_part1": {
                     "en": "Olexander is the managing partner of the firm and coordinates the strategic development of its key practices. He advises clients on corporate governance, investment structuring and cross-border transactions.",
                     "uk": "Олександр є керуючим партнером фірми та координує стратегічний розвиток її ключових практик. Він консультує клієнтів з питань корпоративного управління, структурування інвестицій та транскордонних угод.",
@@ -1933,9 +2004,9 @@
                     "uk": "Партнер з часткою, адвокат",
                     "es": "Socio con participación, abogado"
                 },
-                "email_link": "mailto:patrikov@forstudy.space",
-                "email_text": "patrikov@forstudy.space",
-                "linked_in": "https://www.linkedin.com/in/evgeny-patrikov",
+                "email_link": "mailto:patrikov@hlegal.example",
+                "email_text": "patrikov@hlegal.example",
+                "linked_in": "https://www.linkedin.com/",
                 "bio_part1": {
                     "en": "Evgeny is an equity partner of the firm specializing in commercial litigation and arbitration. He advises clients on contractual disputes, debt recovery, and corporate conflicts, providing comprehensive legal strategies both in Ukraine and internationally.",
                     "uk": "Євген є партнером з часткою фірми, що спеціалізується на комерційних спорах та арбітражі. Він консультує клієнтів щодо договірних спорів, стягнення заборгованості та корпоративних конфліктів, пропонуючи комплексні юридичні стратегії як в Україні, так і за її межами.",
@@ -1979,9 +2050,9 @@
                     "uk": "Юрист",
                     "es": "Asociado"
                 },
-                "email_link": "mailto:melnik@forstudy.space",
-                "email_text": "melnik@forstudy.space",
-                "linked_in": "https://www.linkedin.com/in/vladislav-melnik",
+                "email_link": "mailto:melnik@hlegal.example",
+                "email_text": "melnik@hlegal.example",
+                "linked_in": "https://www.linkedin.com/",
                 "bio_part1": {
                     "en": "Vladislav is an associate of the firm, focusing on corporate and commercial law. He supports senior partners in preparing legal opinions, drafting contracts, and handling procedural documents for court and arbitration cases.",
                     "uk": "Владислав є юристом фірми, що спеціалізується на корпоративному та комерційному праві. Він допомагає старшим партнерам у підготовці юридичних висновків, розробці договорів та процесуальних документів для судових і арбітражних справ.",
@@ -2025,9 +2096,9 @@
                     "uk": "Юрист",
                     "es": "Asociado"
                 },
-                "email_link": "mailto:binn@forstudy.space",
-                "email_text": "binn@forstudy.space",
-                "linked_in": "https://www.linkedin.com/in/sergiy-binn",
+                "email_link": "mailto:binn@hlegal.example",
+                "email_text": "binn@hlegal.example",
+                "linked_in": "https://www.linkedin.com/",
                 "bio_part1": {
                     "en": "Sergiy is an associate focusing on labor and tax law. He assists clients with compliance issues, drafting internal policies, and representing them in disputes with state authorities.",
                     "uk": "Сергій є юристом, що спеціалізується на трудовому та податковому праві. Допомагає клієнтам у питаннях комплаєнсу, підготовці внутрішніх політик та представляє їх у спорах з державними органами.",
@@ -2071,16 +2142,16 @@
                     "uk": "Партнер з часткою, адвокат",
                     "es": "Socia con participación, abogada"
                 },
-                "email_link": "mailto:kobzar@forstudy.space",
-                "email_text": "kobzar@forstudy.space",
-                "linked_in": "https://ua.linkedin.com/in/oksana-shakhmatova-484a01222",
+                "email_link": "mailto:kobzar@hlegal.example",
+                "email_text": "kobzar@hlegal.example",
+                "linked_in": "https://www.linkedin.com/",
                 "bio_part1": {
-                    "en": "Oksana heads the practice of international trade and shipping. He specializes in resolving disputes related to the purchase and sale of raw materials and transportation of goods by sea.",
+                    "en": "Oksana heads the practice of international trade and shipping. She specializes in resolving disputes related to the purchase and sale of raw materials and transportation of goods by sea.",
                     "uk": "Оксана очолює практику міжнародної торгівлі та судноплавства. Спеціалізується на вирішенні спорів, пов’язаних із купівлею-продажем сировини та перевезенням вантажів морем.",
                     "es": "Oksana dirige la práctica de comercio internacional y transporte marítimo. Se especializa en la resolución de disputas relacionadas con la compraventa de materias primas y el transporte de mercancías por mar."
                 },
                 "bio_part2": {
-                    "en": "Desis represents the interests of shipowners, freight forwarders, cargo owners, shipping agents, container lines, as well as international banks and P&I clubs.",
+                    "en": "She represents the interests of shipowners, freight forwarders, cargo owners, shipping agents, container lines, as well as international banks and P&I clubs.",
                     "uk": "Представляє інтереси судновласників, експедиторів, вантажовласників, суднових агентів, контейнерних ліній, а також міжнародних банків і клубів P&I.",
                     "es": "Representa los intereses de armadores, transitarios, cargadores, agentes marítimos, líneas de contenedores, así como de bancos internacionales y clubes P&I."
                 },
@@ -2117,9 +2188,9 @@
                     "uk": "Юрист, адвокат",
                     "es": "Asociada, abogada"
                 },
-                "email_link": "mailto:wovk@forstudy.space",
-                "email_text": "wovk@forstudy.space",
-                "linked_in": "https://www.linkedin.com/in/julia-wovk",
+                "email_link": "mailto:wovk@hlegal.example",
+                "email_text": "wovk@hlegal.example",
+                "linked_in": "https://www.linkedin.com/",
                 "bio_part1": {
                     "en": "Julia is an associate and attorney-at-law specializing in intellectual property and IT law. She advises startups, technology companies, and creative businesses on licensing, software agreements, and protection of intellectual property rights.",
                     "uk": "Юлія є юристом та адвокатом, що спеціалізується на інтелектуальній власності та IT-праві. Консультує стартапи, технологічні компанії та креативні бізнеси з питань ліцензування, договорів на програмне забезпечення та захисту прав інтелектуальної власності.",
@@ -2153,6 +2224,11 @@
             }
         },
         "about_us": {
+            "document_title": {
+                "en": "About us",
+                "uk": "Про нас",
+                "es": "Sobre nosotros"
+            },
             "page_title": {
                 "en": "about us",
                 "uk": "про нас",

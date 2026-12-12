@@ -1,0 +1,8 @@
+{
+    // Prettier formats every file on Ctrl+S, using prettier.config.mjs
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true,
+
+    // The Stylelint extension checks only plain CSS unless told otherwise
+    "stylelint.validate": ["css", "scss"]
+}

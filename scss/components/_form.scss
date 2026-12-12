@@ -29,15 +29,16 @@
         outline: none;
 
         &::placeholder {
-            color: $grey-text
+            color: $grey-text;
         }
-
 
         &:focus {
             border-color: $active-regular;
         }
 
-        &:invalid {
+        // :user-invalid only applies after the visitor has interacted with the field,
+        // so required fields don't load red
+        &:user-invalid {
             border-color: $accent;
             color: $accent;
         }
@@ -54,23 +55,18 @@
         gap: 10px;
     }
 
-
-
     p {
         @extend %h3-caps;
         color: $grey-text;
         text-transform: uppercase;
     }
 
-
     .submit {
-        @include blue_button;
+        @include blue-button;
         max-width: none;
         width: 100%;
     }
 }
-
-
 
 @include breakpoint('tablet-sd') {
     .form {

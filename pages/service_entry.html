@@ -1,240 +1,286 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <title>Service | HLegal</title>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <title>hlegal</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="icon" href="../favicon.ico" sizes="any" />
+        <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" />
+        <link rel="stylesheet" href="../css/reset.css" />
+        <link rel="stylesheet" href="../css/pages/service_entry.css" />
+    </head>
 
-    <link rel="stylesheet" href="../css/reset.css" />
-    <link rel="stylesheet" href="../css/pages/service_entry.css" />
-</head>
+    <body>
+        <div class="container intro_block">
+            <div class="content">
+                <header class="header" data-theme="dark">
+                    <div class="logo">
+                        <a href="../index.html" class="logo__link" data-attr="aria-label" data-translate="logo_link">
+                            <img src="../images/header/dark_theme_logo.svg" alt="our logo" />
+                            <img src="../images/header/slash.svg" alt="" />
+                        </a>
+                        <p class="logo__page_name" data-translate="page_title"></p>
+                    </div>
 
-<body>
-    <div class="container intro_block">
-        <div class="content">
-            <header class="header" data-theme="dark">
+                    <div class="settings_and_contacts">
+                        <ul class="settings_and_contacts__lang">
+                            <li><button type="button" data-lang="uk">УК</button></li>
+                            <li><button type="button" data-lang="es">ES</button></li>
+                            <li><button type="button" data-lang="en">EN</button></li>
+                        </ul>
 
-                <div class="logo">
-                    <img src="../images/header/dark_theme_logo.svg" alt="our logo" />
-                    <img src="../images/header/slash.svg" alt="slash" />
-                    <p data-translate="page_title"></p>
-                </div>
+                        <p class="settings_and_contacts__address" data-translate="address"></p>
 
-                <div class="settings_and_contacts">
-                    <ul class="settings_and_contacts__lang">
-                        <li id="uk" onclick="changeLang('uk')">УК</li>
-                        <li id="es" onclick="changeLang('es')">ES</li>
-                        <li id="en" onclick="changeLang('en')" class="active">EN</li>
-                    </ul>
+                        <a href="tel:0800211927" class="settings_and_contacts__phone" data-translate="phone"></a>
 
-                    <p class="settings_and_contacts__address" data-translate="address"></p>
+                        <a href="https://www.facebook.com/" class="settings_and_contacts__image" aria-label="facebook">
+                            <img src="../images/header/facebook.svg" alt="facebook" class="default_img" />
+                            <img src="../images/header/facebook__active.svg" alt="facebook" class="hover_img" />
+                        </a>
+                    </div>
 
-                    <a href="tel:0800211927" class="settings_and_contacts__phone" data-translate="phone"></a>
+                    <nav>
+                        <button
+                            id="open-menu"
+                            aria-expanded="false"
+                            aria-controls="menu"
+                            data-attr="aria-label"
+                            data-translate="open_menu_btn"
+                        >
+                            <img src="../images/header/dark_theme_menu.svg" alt="" />
+                        </button>
+                        <div id="shade" class="shade invisible"></div>
 
-                    <a href="https://www.facebook.com/p/HL-Legal-100057503766728/" class="settings_and_contacts__image"
-                        aria-label="facebook">
-                        <img src="../images/header/facebook.svg" alt="facebook" class="default-img" />
-                        <img src="../images/header/facebook__active.svg" alt="facebook" class="hover-img" />
-                    </a>
-                </div>
+                        <ul id="menu">
+                            <li>
+                                <button
+                                    id="close-menu"
+                                    aria-expanded="false"
+                                    aria-controls="menu"
+                                    data-attr="aria-label"
+                                    data-translate="close_menu_btn"
+                                >
+                                    <img src="../images/close_icon.svg" alt="" />
+                                </button>
+                            </li>
 
-                <nav>
-                    <button id="open-menu" aria-expanded="false" aria-controls="menu">
-                        <img src="../images/header/dark_theme_menu.svg" alt="menu icon" />
-                    </button>
-                    <div id="shade" class="shade invisible"></div>
+                            <li>
+                                <a href="about_page.html" data-translate="nav_about"></a>
+                            </li>
+                            <li class="active">
+                                <a href="services_page.html" data-translate="nav_services"></a>
+                            </li>
+                            <li>
+                                <a href="team_page.html" data-translate="nav_team"></a>
+                            </li>
+                            <li>
+                                <a href="publications_page.html" data-translate="nav_publications"></a>
+                            </li>
+                            <li>
+                                <a href="contact_page.html" data-translate="nav_contact"></a>
+                            </li>
+                        </ul>
+                    </nav>
+                </header>
 
-                    <ul id="menu" role="menu">
-                        <li>
-                            <button id="close-menu" aria-expanded="true" aria-controls="menu">
-                                <img src="../images/close_icon.svg" alt="exit icon" />
+                <div class="service_container">
+                    <div class="service_info">
+                        <img data-translate="service_image" />
+                        <h1 class="service_name" data-translate="service_name"></h1>
+                        <div class="service_description">
+                            <p data-translate="service_description1"></p>
+                            <p data-translate="service_description2"></p>
+                        </div>
+                        <button id="openForm" data-translate="consultation_button"></button>
+                    </div>
+
+                    <hr class="separating_line" />
+
+                    <div class="services_in_area">
+                        <p class="title" data-translate="services_list_title"></p>
+
+                        <ul class="services_list">
+                            <li data-translate="list_item1"></li>
+                            <li data-translate="list_item3"></li>
+                            <li data-translate="list_item4"></li>
+                            <li data-translate="list_item5"></li>
+                            <li data-translate="list_item2"></li>
+                            <li data-translate="list_item6"></li>
+                            <li data-translate="list_item7"></li>
+                            <li data-translate="list_item8"></li>
+                        </ul>
+                    </div>
+
+                    <div id="popup" class="popup invisible">
+                        <div id="formShade" class="shade"></div>
+
+                        <form id="form" class="form">
+                            <h2 class="form__title" data-translate="form_title"></h2>
+                            <button
+                                id="closeForm"
+                                type="button"
+                                class="close_form"
+                                data-attr="aria-label"
+                                data-translate="close_form_btn"
+                            >
+                                <img src="../images/close_icon.svg" alt="" />
                             </button>
-                        </li>
 
-                        <li role="menuitem">
-                            <a href="about_page.html" data-translate="nav_about"></a>
-                        </li>
-                        <li role="menuitem" class="active">
-                            <a href="services_page.html" data-translate="nav_services"></a>
-                        </li>
-                        <li role="menuitem">
-                            <a href="team_page.html" data-translate="nav_team"></a>
-                        </li>
-                        <li role="menuitem">
-                            <a href="publications_page.html" data-translate="nav_publications"></a>
-                        </li>
-                        <li role="menuitem">
-                            <a href="contact_page.html" data-translate="nav_contact"></a>
-                        </li>
-                    </ul>
-                </nav>
-            </header>
+                            <div class="form__message_content">
+                                <input
+                                    type="text"
+                                    maxlength="30"
+                                    data-attr="placeholder"
+                                    data-translate="name_placeholder"
+                                    required
+                                />
+                                <textarea
+                                    class="message_area"
+                                    rows="3"
+                                    required
+                                    data-attr="placeholder"
+                                    data-translate="message_placeholder"
+                                ></textarea>
+                            </div>
 
-            <div class="service_container">
-                <div class="service_info">
-                    <img data-translate="service_image">
-                    <h2 class="service_name" data-translate="service_name"></h2>
-                    <div class="service_description">
-                        <p data-translate="service_description1"></p>
-                        <p data-translate="service_description2"></p>
+                            <div class="form__contact_info">
+                                <p data-translate="how_to_answer_you"></p>
+                                <input
+                                    type="tel"
+                                    maxlength="20"
+                                    data-attr="placeholder"
+                                    data-translate="tel_placeholder"
+                                />
+                                <input type="email" data-attr="placeholder" data-translate="email_placeholder" />
+                            </div>
+
+                            <button type="submit" class="submit" data-translate="form_submit"></button>
+                        </form>
                     </div>
-                    <button id="openForm" data-translate="consultation_button"></button>
                 </div>
+            </div>
+        </div>
 
-                <hr class="separating_line">
-
-                <div class="services_in_area">
-                    <p class="title" data-translate="services_list_title"></p>
-
-                    <ul class="services_list">
-                        <li data-translate="list_item1"></li>
-                        <li data-translate="list_item3"></li>
-                        <li data-translate="list_item4"></li>
-                        <li data-translate="list_item5"></li>
-                        <li data-translate="list_item2"></li>
-                        <li data-translate="list_item6"></li>
-                        <li data-translate="list_item7"></li>
-                        <li data-translate="list_item8"></li>
-                    </ul>
-                </div>
-
-                <div id="popup" class="popup invisible">
-                    <div id="formShade" class="shade"></div>
-
-                    <form id="form" class="form">
-                        <h2 class="form__title" data-translate="form_title"></h2>
-                        <button id="closeForm" type="button" class="close_form"><img
-                                src="../images/close_icon.svg"></button>
-
-                        <div class="form__message_content">
-                            <input type="text" maxlength="30" data-attr="placeholder" data-translate="name_placeholder">
-                            <textarea class="message_area" rows="3" data-attr="placeholder"
-                                data-translate="message_placeholder"></textarea>
+        <div class="container publications">
+            <div class="content">
+                <h3><a href="publications_page.html" data-translate="publications_link"></a></h3>
+                <h2 data-translate="publications_title"></h2>
+                <div class="publications_list">
+                    <div class="publications_list__element">
+                        <img data-translate="publication_1_image" alt="Equity associate" />
+                        <div class="text_box">
+                            <h4 class="text_box__title">
+                                <a
+                                    href="publication_entry.html?id=equity_associate"
+                                    data-translate="publication_1_title"
+                                ></a>
+                            </h4>
+                            <p class="text_box__date" data-translate="publication_1_date"></p>
+                            <hr />
+                            <p class="text_box__text" data-translate="publication_1_text"></p>
                         </div>
+                    </div>
 
-                        <div class="form__contact_info">
-                            <p data-translate="how_to_answer_you"></p>
-                            <input type="tel" maxlength="20" data-attr="placeholder" data-translate="tel_placeholder">
-                            <input type="email" data-attr="placeholder" data-translate="email_placeholder">
+                    <div class="publications_list__element">
+                        <img
+                            data-translate="publication_2_image"
+                            alt="GDPR beyond the EU: what the €50 million fine against Google means for Ukrainian business"
+                        />
+                        <div class="text_box">
+                            <h4 class="text_box__title">
+                                <a href="publication_entry.html?id=gdpr" data-translate="publication_2_title"></a>
+                            </h4>
+                            <p class="text_box__date" data-translate="publication_2_date"></p>
+                            <hr />
+                            <p class="text_box__text" data-translate="publication_2_text"></p>
                         </div>
+                    </div>
 
-                        <button type="submit" class="submit" data-translate="form_submit"></button>
-                    </form>
+                    <div class="publications_list__element">
+                        <img data-translate="publication_3_image" alt="Millennial Testament" />
+                        <div class="text_box">
+                            <h4 class="text_box__title">
+                                <a
+                                    href="publication_entry.html?id=millennials"
+                                    data-translate="publication_3_title"
+                                ></a>
+                            </h4>
+                            <p class="text_box__date" data-translate="publication_3_date"></p>
+                            <hr />
+                            <p class="text_box__text" data-translate="publication_3_text"></p>
+                        </div>
+                    </div>
                 </div>
-
             </div>
-
         </div>
-    </div>
 
-    <div class="container publications">
-        <div class="content">
-            <h3><a href="publications" data-translate="publications_link"></a></h3>
-            <h2 data-translate="publications_title"></h2>
-            <div class="publications_list">
-
-                <div class="publications_list__element">
-                    <img data-translate="publication_1_image" alt="Equity associate" />
-                    <div class="text_box">
-                        <h4 class="text_box__title">
-                            <a href="publication_entry.html?id=equity_associate" data-translate="publication_1_title"></a>
-                        </h4>
-                        <p class="text_box__date" data-translate="publication_1_date"></p>
-                        <hr />
-                        <p class="text_box__text" data-translate="publication_1_text"></p>
+        <footer class="container">
+            <div class="content footer">
+                <div class="contacts_and_address">
+                    <p class="contacts_and_address__address">
+                        <span data-translate="footer_address"></span>
+                        <a
+                            href="https://www.google.com/maps?q=вул.+Мечникова+14%2F1+Київ"
+                            target="_blank"
+                            data-translate="footer__map_link"
+                        ></a>
+                    </p>
+                    <div class="contacts_and_address__contacts">
+                        <a href="https://www.facebook.com/" class="facebook_img" aria-label="facebook">
+                            <img src="../images/facebook.svg" alt="facebook" class="default_img" />
+                            <img src="../images/facebook__active.svg" alt="facebook" class="hover_img" />
+                        </a>
+                        <a href="tel:0800211927" class="phone" data-translate="footer_phone"></a>
+                        <a href="mailto:office@hlegal.example" class="email" data-translate="footer_email"></a>
                     </div>
                 </div>
 
-                <div class="publications_list__element">
-                    <img data-translate="publication_2_image"
-                        alt="Penalty for the Good Corporation: what will happen to Google and others for violating the GDPR" />
-                    <div class="text_box">
-                        <h4 class="text_box__title">
-                            <a href="publication_entry.html?id=gdpr" data-translate="publication_2_title"></a>
-                        </h4>
-                        <p class="text_box__date" data-translate="publication_2_date"></p>
-                        <hr />
-                        <p class="text_box__text" data-translate="publication_2_text"></p>
-                    </div>
-                </div>
-
-                <div class="publications_list__element">
-                    <img data-translate="publication_3_image" alt="Millennial Testament" />
-                    <div class="text_box">
-                        <h4 class="text_box__title">
-                            <a href="publication_entry.html?id=millennials" data-translate="publication_3_title"></a>
-                        </h4>
-                        <p class="text_box__date" data-translate="publication_3_date"></p>
-                        <hr />
-                        <p class="text_box__text" data-translate="publication_3_text"></p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </div>
-
-    <footer class="container">
-        <div class="content footer">
-            <div class="contacts_and_address">
-                <p class="contacts_and_address__address">
-                    <span data-translate="footer_address"></span>
-                    <a href="https://www.google.com/maps?q=вул.+Мечникова+14%2F1+Київ" target="_blank"
-                        data-translate="footer__map_link"></a>
-                </p>
-                <div class="contacts_and_address__contacts">
-                    <a href="https://www.facebook.com/p/HL-Legal-100057503766728/" class="facebook-img"
-                        aria-label="facebook">
-                        <img src="../images/facebook.svg" alt="facebook" class="default-img" />
-                        <img src="../images/facebook__active.svg" alt="facebook" class="hover-img" />
-                    </a>
-                    <a href="tel:0800211927" class="phone" data-translate="footer_phone"></a>
-                    <a href="mailto:contact@forstudy.space" class="email" data-translate="footer_email"></a>
+                <div class="copyright">
+                    <p data-translate="footer_copyright"></p>
+                    <p class="copyright__note" data-translate="footer_disclaimer"></p>
                 </div>
             </div>
+        </footer>
 
-            <p class="copyright" data-translate="footer_copyright"></p>
-        </div>
-    </footer>
+        <script src="../js/header.js"></script>
+        <script src="../js/translation.js"></script>
+        <script src="../js/form.js"></script>
+        <script>
+            const pageCategory = "entry";
+            const pageName = "service_entry";
+            const componentsList = ["header", "form", "publications", "footer"];
 
-    <script src="../js/header.js"></script>
-    <script src="../js/translation.js"></script>
-    <script>
-        const pageCategory = "entry";
-        const pageName = "service_entry";
-        const componentsList = ["header", "form", "publications", "footer"]
+            const popup = document.getElementById("popup");
+            const openFormBtn = document.getElementById("openForm");
+            const closeFormBtn = document.getElementById("closeForm");
+            const formShade = document.getElementById("formShade");
+            const form = document.getElementById("form");
 
-        const popup = document.getElementById('popup');
-        const openFormBtn = document.getElementById('openForm');
-        const closeFormBtn = document.getElementById('closeForm');
-        const formShade = document.getElementById('formShade');
-        const form = document.getElementById('form');
+            openFormBtn.addEventListener("click", () => {
+                popup.classList.remove("invisible");
+            });
 
-        openFormBtn.addEventListener('click', () => {
-            popup.classList.remove('invisible');
-        });
+            function closeForm() {
+                popup.classList.add("invisible");
+                form.reset();
+            }
 
-        function closeForm() {
-            popup.classList.add('invisible');
-            form.reset();
-        }
+            closeFormBtn.addEventListener("click", () => {
+                closeForm();
+            });
 
-        closeFormBtn.addEventListener('click', () => {
-            closeForm();
-        });
+            formShade.addEventListener("click", () => {
+                closeForm();
+            });
 
-
-        formShade.addEventListener('click', () => {
-            closeForm();
-        });
-
-        form.addEventListener('submit', (e) => {
-            e.preventDefault();
-            console.log('Форма надіслана!');
-            closeForm();
-        });
-    </script>
-</body>
-
+            form.addEventListener("submit", e => {
+                e.preventDefault();
+                closeForm();
+            });
+        </script>
+    </body>
 </html>

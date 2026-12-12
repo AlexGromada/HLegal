@@ -1,319 +1,362 @@
-<!DOCTYPE html>
-<html lang="en" style="scroll-behavior: smooth;">
+<!doctype html>
+<html lang="en" style="scroll-behavior: smooth">
+    <head>
+        <title>Home | HLegal</title>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <title></title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="icon" href="favicon.ico" sizes="any" />
+        <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" />
+        <link rel="stylesheet" href="css/reset.css" />
+        <link rel="stylesheet" href="css/pages/homepage.css" />
+    </head>
 
-    <link rel="stylesheet" href="css/reset.css" />
-    <link rel="stylesheet" href="css/pages/homepage.css" />
-</head>
+    <body>
+        <div class="container intro_block">
+            <div class="content">
+                <div class="intro_block__splash">
+                    <header class="header" data-theme="dark">
+                        <div class="logo">
+                            <a href="index.html" class="logo__link" data-attr="aria-label" data-translate="logo_link">
+                                <img src="./images/header/dark_theme_logo.svg" alt="our logo" />
+                                <img src="./images/header/slash.svg" alt="" />
+                            </a>
+                        </div>
 
-<body>
-    <div class="container intro_block">
-        <div class="content">
-            <div class="intro_block__splash">
-                <header class="header" data-theme="dark">
+                        <div class="settings_and_contacts">
+                            <ul class="settings_and_contacts__lang">
+                                <li><button type="button" data-lang="uk">УК</button></li>
+                                <li><button type="button" data-lang="es">ES</button></li>
+                                <li><button type="button" data-lang="en">EN</button></li>
+                            </ul>
 
-                    <div class="logo">
-                        <img src="./images/header/dark_theme_logo.svg" alt="our logo" />
-                        <img src="./images/header/slash.svg" alt="slash" />
-                    </div>
+                            <p class="settings_and_contacts__address" data-translate="address"></p>
 
-                    <div class="settings_and_contacts">
-                        <ul class="settings_and_contacts__lang">
-                            <li id="uk" onclick="changeLang('uk'); refreshTranslationsAndSetupClicks()">УК</li>
-                            <li id="es" onclick="changeLang('es'); refreshTranslationsAndSetupClicks()">ES</li>
-                            <li id="en" onclick="changeLang('en'); refreshTranslationsAndSetupClicks()">EN</li>
-                        </ul>
+                            <a href="tel:0800211927" class="settings_and_contacts__phone" data-translate="phone"></a>
 
-                        <p class="settings_and_contacts__address" data-translate="address"></p>
+                            <a
+                                href="https://www.facebook.com/"
+                                class="settings_and_contacts__image"
+                                aria-label="facebook"
+                            >
+                                <img src="./images/header/facebook.svg" alt="facebook" class="default_img" />
+                                <img src="./images/header/facebook__active.svg" alt="facebook" class="hover_img" />
+                            </a>
+                        </div>
 
-                        <a href="tel:0800211927" class="settings_and_contacts__phone" data-translate="phone"></a>
+                        <nav>
+                            <button
+                                id="open-menu"
+                                aria-expanded="false"
+                                aria-controls="menu"
+                                data-attr="aria-label"
+                                data-translate="open_menu_btn"
+                            >
+                                <img src="./images/header/dark_theme_menu.svg" alt="" />
+                            </button>
+                            <div id="shade" class="shade invisible"></div>
 
-                        <a href="https://www.facebook.com/p/HL-Legal-100057503766728/"
-                            class="settings_and_contacts__image" aria-label="facebook">
-                            <img src="./images/header/facebook.svg" alt="facebook" class="default-img" />
-                            <img src="./images/header/facebook__active.svg" alt="facebook" class="hover-img" />
-                        </a>
-                    </div>
+                            <ul id="menu">
+                                <li>
+                                    <button
+                                        id="close-menu"
+                                        aria-expanded="false"
+                                        aria-controls="menu"
+                                        data-attr="aria-label"
+                                        data-translate="close_menu_btn"
+                                    >
+                                        <img src="./images/close_icon.svg" alt="" />
+                                    </button>
+                                </li>
 
-                    <nav>
-                        <button id="open-menu" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
-                            <img src="./images/header/dark_theme_menu.svg" alt="menu icon" />
-                        </button>
-                        <div id="shade" class="shade invisible"></div>
+                                <li>
+                                    <a href="pages/about_page.html" data-translate="nav_about"></a>
+                                </li>
+                                <li>
+                                    <a href="pages/services_page.html" data-translate="nav_services"></a>
+                                </li>
+                                <li>
+                                    <a href="pages/team_page.html" data-translate="nav_team"></a>
+                                </li>
+                                <li>
+                                    <a href="pages/publications_page.html" data-translate="nav_publications"></a>
+                                </li>
+                                <li>
+                                    <a href="pages/contact_page.html" data-translate="nav_contact"></a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </header>
 
-                        <ul id="menu" role="menu">
-                            <li>
-                                <button id="close-menu" aria-expanded="true" aria-controls="menu"
-                                    aria-label="Close menu">
-                                    <img src="./images/close_icon.svg" alt="exit icon" />
-                                </button>
-                            </li>
-
-                            <li role="menuitem">
-                                <a href="pages/about_page.html" data-translate="nav_about"></a>
-                            </li>
-                            <li role="menuitem">
-                                <a href="pages/services_page.html" data-translate="nav_services"></a>
-                            </li>
-                            <li role="menuitem">
-                                <a href="pages/team_page.html" data-translate="nav_team"></a>
-                            </li>
-                            <li role="menuitem">
-                                <a href="pages/publications_page.html" data-translate="nav_publications"></a>
-                            </li>
-                            <li role="menuitem">
-                                <a href="pages/contact_page.html" data-translate="nav_contact"></a>
-                            </li>
-                        </ul>
-                    </nav>
-                </header>
-
-                <p class="slogan" data-translate="slogan"></p>
-                <a href="#qualities" class="scroll_button" aria-label="Scroll down">
-                    <img class="scroll default-img" src="images/homepage/scroll.svg" alt="scroll button" />
-                    <img class="scroll hover-img" src="images/homepage/scroll_hover.svg" alt="scroll button" />
-                </a>
-            </div>
-
-            <div class="intro_block__qualities" id="qualities">
-                <ul class="experience_list">
-                    <li class="active" data-translate="qualities_label" data-quality="quality_1"></li>
-                    <li data-translate="qualities_label" data-quality="quality_2"></li>
-                    <li data-translate="qualities_label" data-quality="quality_3"></li>
-                    <li data-translate="qualities_label" data-quality="quality_4"></li>
-                </ul>
-
-                <div class="info">
-                    <h2 class="title" data-translate="qualities_title"></h2>
-                    <p class="text" data-translate="qualities_text"></p>
-                </div>
-            </div>
-
-            <div class="services">
-                <h3><a href="pages/services_page.html" data-translate="services_link"></a></h3>
-                <h2 data-translate="services_title"></h2>
-
-                <div class="services_list">
-
-                    <div class="services_list__element">
-                        <img src="./images/services_icons/ecommerce.svg" alt="ecommerce" />
-                        <h3><a href="pages/service_entry.html?id=ecommerce" data-translate="service_it_ecommerce"></a>
-                        </h3>
-                        <p data-translate="service_it_ecommerce_text"></p>
-                    </div>
-
-                    <div class="services_list__element">
-                        <img src="./images/services_icons/support.svg" alt="support" />
-                        <h3><a href="pages/service_entry.html?id=legal_support"
-                                data-translate="service_legal_support"></a>
-                        </h3>
-                        <p data-translate="service_legal_support_text"></p>
-                    </div>
-
-                    <div class="services_list__element">
-                        <img src="./images/services_icons/corporate.svg" alt="corporate" />
-                        <h3><a href="pages/service_entry.html?id=corporate_structuring"
-                                data-translate="service_corporate_structuring"></a></h3>
-                        <p data-translate="service_corporate_structuring_text"></p>
-                    </div>
-
-                    <div class="services_list__element">
-                        <img src="./images/services_icons/trust.svg" alt="trust" />
-                        <h3><a href="pages/service_entry.html?id=contract_relations"
-                                data-translate="service_contract_relations"></a></h3>
-                        <p data-translate="service_contract_relations_text"></p>
-                    </div>
-
-                    <div class="services_list__element">
-                        <img src="./images/services_icons/protection.svg" alt="protection" />
-                        <h3><a href="pages/service_entry.html?id=business_protection"
-                                data-translate="service_business_protection"></a>
-                        </h3>
-                        <p data-translate="service_business_protection_text"></p>
-                    </div>
-
-                    <div class="services_list__element">
-                        <img src="./images/services_icons/court.svg" alt="court" />
-                        <h3><a href="pages/service_entry.html?id=judicial_representation"
-                                data-translate="service_judicial_representation"></a>
-                        </h3>
-                        <p data-translate="service_judicial_representation_text"></p>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="container">
-        <div class="content slider">
-            <div class="slider_content">
-                <img src="./images/team/olexander_olexandrovsky.jpg" alt="Alexander Alexandrovsky" />
-                <div class="text_box">
-                    <h3 class="text_box__link"><a href="pages/team_page.html" data-translate="slider_team_link"></a>
-                    </h3>
-                    <h2 class="text_box__title" data-translate="slider_title"></h2>
-                    <h4 class="text_box__name" data-translate="slider_name"></h4>
-                    <p class="text_box__role" data-translate="slider_role"></p>
-                </div>
-            </div>
-
-            <ul class="slider-dots">
-                <li class="dot active"></li>
-                <li class="dot"></li>
-                <li class="dot"></li>
-            </ul>
-        </div>
-    </div>
-
-    <div class="container">
-        <div class="content partners">
-            <h3 data-translate="partners_title"></h3>
-            <div class="photo_collage">
-                <img src="./images/partners/Hillel.jpg" alt="Hillel" />
-                <img src="./images/partners/WannaBiz.jpg" alt="WannaBiz" />
-                <img src="./images/partners/Tapgerine.jpg" alt="Tapgerine" />
-                <img src="./images/partners/3DLook.jpg" alt="3DLook" />
-                <img src="./images/partners/Orangear.jpg" alt="Orangear" />
-                <img src="./images/partners/Adteligent.jpg" alt="Adteligent" />
-                <img src="./images/partners/Clickky.jpg" alt="Clickky" />
-                <img src="./images/partners/EcoLeasing.jpg" alt="EcoLeasing" />
-                <img src="./images/partners/InfraTek.jpg" alt="InfraTek" />
-                <img src="./images/partners/CityPark.jpg" alt="CityPark" />
-                <img src="./images/partners/ArtPrint.jpg" alt="ArtPrint" />
-                <img src="./images/partners/UltimateCard.jpg" alt="UltimateCard" />
-            </div>
-        </div>
-    </div>
-
-    <div class="container publications">
-        <div class="content">
-            <h3><a href="pages/publications_page.html" data-translate="publications_link"></a></h3>
-            <h2 data-translate="publications_title"></h2>
-            <div class="publications_list">
-
-                <div class="publications_list__element">
-                    <img src="./images/publications/equity.jpg" alt="Equity associate" />
-                    <div class="text_box">
-                        <h4 class="text_box__title">
-                            <a href="pages/publication_entry.html?id=equity_associate"
-                                data-translate="publication_1_title"></a>
-                        </h4>
-                        <p class="text_box__date" data-translate="publication_1_date"></p>
-                        <hr />
-                        <p class="text_box__text" data-translate="publication_1_text"></p>
-                    </div>
-                </div>
-
-                <div class="publications_list__element">
-                    <img src="./images/publications/gdpr.jpg"
-                        alt="Penalty for the Good Corporation: what will happen to Google and others for violating the GDPR" />
-                    <div class="text_box">
-                        <h4 class="text_box__title">
-                            <a href="pages/publication_entry.html?id=gdpr" data-translate="publication_2_title"></a>
-                        </h4>
-                        <p class="text_box__date" data-translate="publication_2_date"></p>
-                        <hr />
-                        <p class="text_box__text" data-translate="publication_2_text"></p>
-                    </div>
-                </div>
-
-                <div class="publications_list__element">
-                    <img src="./images/publications/milennials.jpg" alt="Millennial Testament" />
-                    <div class="text_box">
-                        <h4 class="text_box__title">
-                            <a href="pages/publication_entry.html?id=millennials"
-                                data-translate="publication_3_title"></a>
-                        </h4>
-                        <p class="text_box__date" data-translate="publication_3_date"></p>
-                        <hr />
-                        <p class="text_box__text" data-translate="publication_3_text"></p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </div>
-
-    <footer class="container">
-        <div class="content">
-            <div class="contacts_and_address">
-                <p class="contacts_and_address__address">
-                    <span data-translate="footer_address"></span>
-                    <a href="https://www.google.com/maps?q=вул.+Мечникова+14%2F1+Київ" target="_blank"
-                        data-translate="footer__map_link"></a>
-                </p>
-                <div class="contacts_and_address__contacts">
-                    <a href="https://www.facebook.com/p/HL-Legal-100057503766728/" class="facebook-img"
-                        aria-label="facebook">
-                        <img src="./images/facebook.svg" alt="facebook" class="default-img" />
-                        <img src="./images/facebook__active.svg" alt="facebook" class="hover-img" />
+                    <h1 class="slogan" data-translate="slogan"></h1>
+                    <a href="#qualities" class="scroll_button" aria-label="Scroll down">
+                        <img class="scroll default_img" src="images/homepage/scroll.svg" alt="scroll button" />
+                        <img class="scroll hover_img" src="images/homepage/scroll_hover.svg" alt="scroll button" />
                     </a>
-                    <a href="tel:0800211927" class="phone" data-translate="footer_phone"></a>
-                    <a href="mailto:contact@forstudy.space" class="email" data-translate="footer_email"></a>
+                </div>
+
+                <div class="intro_block__qualities" id="qualities">
+                    <ul class="experience_list">
+                        <li class="active" data-translate="qualities_label" data-quality="quality_1"></li>
+                        <li data-translate="qualities_label" data-quality="quality_2"></li>
+                        <li data-translate="qualities_label" data-quality="quality_3"></li>
+                        <li data-translate="qualities_label" data-quality="quality_4"></li>
+                    </ul>
+
+                    <div class="info">
+                        <h2 class="title" data-translate="qualities_title"></h2>
+                        <p class="text" data-translate="qualities_text"></p>
+                    </div>
+                </div>
+
+                <div class="services">
+                    <h3><a href="pages/services_page.html" data-translate="services_link"></a></h3>
+                    <h2 data-translate="services_title"></h2>
+
+                    <div class="services_list">
+                        <div class="services_list__element">
+                            <img src="./images/services_icons/ecommerce.svg" alt="ecommerce" />
+                            <h3>
+                                <a
+                                    href="pages/service_entry.html?id=ecommerce"
+                                    data-translate="service_it_ecommerce"
+                                ></a>
+                            </h3>
+                            <p data-translate="service_it_ecommerce_text"></p>
+                        </div>
+
+                        <div class="services_list__element">
+                            <img src="./images/services_icons/support.svg" alt="support" />
+                            <h3>
+                                <a
+                                    href="pages/service_entry.html?id=legal_support"
+                                    data-translate="service_legal_support"
+                                ></a>
+                            </h3>
+                            <p data-translate="service_legal_support_text"></p>
+                        </div>
+
+                        <div class="services_list__element">
+                            <img src="./images/services_icons/corporate.svg" alt="corporate" />
+                            <h3>
+                                <a
+                                    href="pages/service_entry.html?id=corporate_structuring"
+                                    data-translate="service_corporate_structuring"
+                                ></a>
+                            </h3>
+                            <p data-translate="service_corporate_structuring_text"></p>
+                        </div>
+
+                        <div class="services_list__element">
+                            <img src="./images/services_icons/trust.svg" alt="trust" />
+                            <h3>
+                                <a
+                                    href="pages/service_entry.html?id=contract_relations"
+                                    data-translate="service_contract_relations"
+                                ></a>
+                            </h3>
+                            <p data-translate="service_contract_relations_text"></p>
+                        </div>
+
+                        <div class="services_list__element">
+                            <img src="./images/services_icons/protection.svg" alt="protection" />
+                            <h3>
+                                <a
+                                    href="pages/service_entry.html?id=business_protection"
+                                    data-translate="service_business_protection"
+                                ></a>
+                            </h3>
+                            <p data-translate="service_business_protection_text"></p>
+                        </div>
+
+                        <div class="services_list__element">
+                            <img src="./images/services_icons/court.svg" alt="court" />
+                            <h3>
+                                <a
+                                    href="pages/service_entry.html?id=judicial_representation"
+                                    data-translate="service_judicial_representation"
+                                ></a>
+                            </h3>
+                            <p data-translate="service_judicial_representation_text"></p>
+                        </div>
+                    </div>
                 </div>
             </div>
-
-            <p class="copyright" data-translate="footer_copyright"></p>
         </div>
-    </footer>
 
-    <script src="js/header.js"></script>
-    <script src="js/translation.js"></script>
-    <script>
-        const pageCategory = "static";
-        const pageName = "homepage";
-        const componentsList = ["header", "partners", "publications", "services", "footer"]
+        <div class="container">
+            <div class="content slider" data-slider data-slider-autoplay="7000">
+                <div class="slider__viewport">
+                    <!-- slides are built by js/team_slider.js from the template below -->
+                    <div id="team_slider_track" class="slider__track" data-slider-track></div>
+                </div>
 
-        fetch('data/translation.json')
-            .then(res => res.json())
-            .then(json => {
-                translation = json;
-                refreshTranslationsAndSetupClicks();
-                loadContent(pageCategory, pageName, componentsList);
-            })
+                <ul class="slider__dots" data-slider-dots></ul>
 
-        function refreshTranslationsAndSetupClicks() {
-            const content = translation.pages[pageName];
-            if (!content) return;
+                <template id="team_slide_template">
+                    <div class="slider_content">
+                        <img />
+                        <div class="text_box">
+                            <h3 class="text_box__link"><a href="pages/team_page.html"></a></h3>
+                            <h2 class="text_box__title"></h2>
+                            <h4 class="text_box__name"></h4>
+                            <p class="text_box__role"></p>
+                        </div>
+                    </div>
+                </template>
+            </div>
+        </div>
 
-            document.querySelectorAll(".experience_list li").forEach(li => {
-                const key = li.getAttribute("data-quality");
-                if (key && content[key]?.label) {
-                    li.textContent = content[key].label[currentLang];
+        <div class="container">
+            <div class="content partners">
+                <h3 data-translate="partners_title"></h3>
+                <div class="photo_collage">
+                    <img src="./images/partners/Hillel.jpg" alt="Hillel" />
+                    <img src="./images/partners/WannaBiz.jpg" alt="WannaBiz" />
+                    <img src="./images/partners/Tapgerine.jpg" alt="Tapgerine" />
+                    <img src="./images/partners/3DLook.jpg" alt="3DLook" />
+                    <img src="./images/partners/Orangear.jpg" alt="Orangear" />
+                    <img src="./images/partners/Adteligent.jpg" alt="Adteligent" />
+                    <img src="./images/partners/Clickky.jpg" alt="Clickky" />
+                    <img src="./images/partners/EcoLeasing.jpg" alt="EcoLeasing" />
+                    <img src="./images/partners/InfraTek.jpg" alt="InfraTek" />
+                    <img src="./images/partners/CityPark.jpg" alt="CityPark" />
+                    <img src="./images/partners/ArtPrint.jpg" alt="ArtPrint" />
+                    <img src="./images/partners/UltimateCard.jpg" alt="UltimateCard" />
+                </div>
+            </div>
+        </div>
+
+        <div class="container publications">
+            <div class="content">
+                <h3><a href="pages/publications_page.html" data-translate="publications_link"></a></h3>
+                <h2 data-translate="publications_title"></h2>
+                <div class="publications_list">
+                    <div class="publications_list__element">
+                        <img src="./images/publications/equity.jpg" alt="Equity associate" />
+                        <div class="text_box">
+                            <h4 class="text_box__title">
+                                <a
+                                    href="pages/publication_entry.html?id=equity_associate"
+                                    data-translate="publication_1_title"
+                                ></a>
+                            </h4>
+                            <p class="text_box__date" data-translate="publication_1_date"></p>
+                            <hr />
+                            <p class="text_box__text" data-translate="publication_1_text"></p>
+                        </div>
+                    </div>
+
+                    <div class="publications_list__element">
+                        <img
+                            src="./images/publications/gdpr.jpg"
+                            alt="GDPR beyond the EU: what the €50 million fine against Google means for Ukrainian business"
+                        />
+                        <div class="text_box">
+                            <h4 class="text_box__title">
+                                <a href="pages/publication_entry.html?id=gdpr" data-translate="publication_2_title"></a>
+                            </h4>
+                            <p class="text_box__date" data-translate="publication_2_date"></p>
+                            <hr />
+                            <p class="text_box__text" data-translate="publication_2_text"></p>
+                        </div>
+                    </div>
+
+                    <div class="publications_list__element">
+                        <img src="./images/publications/milennials.jpg" alt="Millennial Testament" />
+                        <div class="text_box">
+                            <h4 class="text_box__title">
+                                <a
+                                    href="pages/publication_entry.html?id=millennials"
+                                    data-translate="publication_3_title"
+                                ></a>
+                            </h4>
+                            <p class="text_box__date" data-translate="publication_3_date"></p>
+                            <hr />
+                            <p class="text_box__text" data-translate="publication_3_text"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="container">
+            <div class="content">
+                <div class="contacts_and_address">
+                    <p class="contacts_and_address__address">
+                        <span data-translate="footer_address"></span>
+                        <a
+                            href="https://www.google.com/maps?q=вул.+Мечникова+14%2F1+Київ"
+                            target="_blank"
+                            data-translate="footer__map_link"
+                        ></a>
+                    </p>
+                    <div class="contacts_and_address__contacts">
+                        <a href="https://www.facebook.com/" class="facebook_img" aria-label="facebook">
+                            <img src="./images/facebook.svg" alt="facebook" class="default_img" />
+                            <img src="./images/facebook__active.svg" alt="facebook" class="hover_img" />
+                        </a>
+                        <a href="tel:0800211927" class="phone" data-translate="footer_phone"></a>
+                        <a href="mailto:office@hlegal.example" class="email" data-translate="footer_email"></a>
+                    </div>
+                </div>
+
+                <div class="copyright">
+                    <p data-translate="footer_copyright"></p>
+                    <p class="copyright__note" data-translate="footer_disclaimer"></p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="js/header.js"></script>
+        <script src="js/translation.js"></script>
+        <script src="js/slider.js"></script>
+        <script src="js/team_slider.js"></script>
+        <script>
+            const pageCategory = "static";
+            const pageName = "homepage";
+            const componentsList = ["header", "partners", "publications", "services", "footer"];
+
+            document.addEventListener("contentloaded", refreshTranslationsAndSetupClicks);
+
+            function refreshTranslationsAndSetupClicks() {
+                const content = translation.pages[pageName];
+                if (!content) return;
+
+                document.querySelectorAll(".experience_list li").forEach(li => {
+                    const key = li.getAttribute("data-quality");
+                    if (key && content[key]?.label) {
+                        li.textContent = content[key].label[currentLang];
+                    }
+                });
+
+                function updateQualityContent(qualityKey) {
+                    if (!qualityKey) return;
+                    const quality = content[qualityKey];
+                    if (!quality) return;
+
+                    const titleEl = document.querySelector("[data-translate='qualities_title']");
+                    const textEl = document.querySelector("[data-translate='qualities_text']");
+                    if (titleEl) titleEl.textContent = quality.title[currentLang];
+                    if (textEl) textEl.textContent = quality.text[currentLang];
                 }
-            });
 
-            function updateQualityContent(qualityKey) {
-                if (!qualityKey) return;
-                const quality = content[qualityKey];
-                if (!quality) return;
+                document.querySelectorAll(".experience_list li").forEach(li => {
+                    li.onclick = () => {
+                        document.querySelectorAll(".experience_list li").forEach(el => el.classList.remove("active"));
+                        li.classList.add("active");
+                        updateQualityContent(li.getAttribute("data-quality"));
+                    };
+                });
 
-                const titleEl = document.querySelector("[data-translate='qualities_title']");
-                const textEl = document.querySelector("[data-translate='qualities_text']");
-                if (titleEl) titleEl.textContent = quality.title[currentLang];
-                if (textEl) textEl.textContent = quality.text[currentLang];
+                const activeLi = document.querySelector(".experience_list li.active");
+                if (activeLi) {
+                    updateQualityContent(activeLi.getAttribute("data-quality"));
+                }
             }
-
-            document.querySelectorAll(".experience_list li").forEach(li => {
-                li.onclick = () => {
-                    document.querySelectorAll(".experience_list li").forEach(el => el.classList.remove("active"));
-                    li.classList.add("active");
-                    updateQualityContent(li.getAttribute("data-quality"));
-                };
-            });
-
-            const activeLi = document.querySelector(".experience_list li.active");
-            if (activeLi) {
-                updateQualityContent(activeLi.getAttribute("data-quality"));
-            }
-        }
-    </script>
-
-</body>
-
+        </script>
+    </body>
 </html>

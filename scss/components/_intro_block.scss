@@ -8,26 +8,26 @@
     margin-bottom: 80px !important;
 
     &::before {
-        content: "";
+        content: '';
         position: absolute;
         bottom: 0;
         transform: translateY(100%);
         left: 20px;
         right: 20px;
         height: 10px;
-        background-color: #CACADB;
+        background-color: #cacadb;
         border-bottom-right-radius: 12px;
         border-bottom-left-radius: 12px;
     }
 
     &::after {
-        content: "";
+        content: '';
         position: absolute;
         transform: translateY(100%);
         left: 40px;
         right: 40px;
         height: 10px;
-        background-color: #E7E7F2;
+        background-color: #e7e7f2;
         border-bottom-right-radius: 12px;
         border-bottom-left-radius: 12px;
     }

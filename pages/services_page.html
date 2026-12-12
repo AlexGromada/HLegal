@@ -1,179 +1,217 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <title>Services | HLegal</title>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <title>hlegal</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="icon" href="../favicon.ico" sizes="any" />
+        <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" />
+        <link rel="stylesheet" href="../css/reset.css" />
+        <link rel="stylesheet" href="../css/pages/services_page.css" />
+    </head>
 
-    <link rel="stylesheet" href="../css/reset.css" />
-    <link rel="stylesheet" href="../css/pages/services_page.css" />
-</head>
-
-<body>
-    <div class="container intro_block">
-        <div class="content">
-            <header class="header" data-theme="dark">
-
-                <div class="logo">
-                    <img src="../images/header/dark_theme_logo.svg" alt="our logo" />
-                    <img src="../images/header/slash.svg" alt="slash" />
-                    <p data-translate="page_title"></p>
-                </div>
-
-                <div class="settings_and_contacts">
-                    <ul class="settings_and_contacts__lang">
-                        <li id="uk" onclick="changeLang('uk')">УК</li>
-                        <li id="es" onclick="changeLang('es')">ES</li>
-                        <li id="en" onclick="changeLang('en')" class="active">EN</li>
-                    </ul>
-
-                    <p class="settings_and_contacts__address" data-translate="address"></p>
-
-                    <a href="tel:0800211927" class="settings_and_contacts__phone" data-translate="phone"></a>
-
-                    <a href="https://www.facebook.com/p/HL-Legal-100057503766728/" class="settings_and_contacts__image"
-                        aria-label="facebook">
-                        <img src="../images/header/facebook.svg" alt="facebook" class="default-img" />
-                        <img src="../images/header/facebook__active.svg" alt="facebook" class="hover-img" />
-                    </a>
-                </div>
-
-                <nav>
-                    <button id="open-menu" aria-expanded="false" aria-controls="menu">
-                        <img src="../images/header/dark_theme_menu.svg" alt="menu icon" />
-                    </button>
-                    <div id="shade" class="shade invisible"></div>
-
-                    <ul id="menu" role="menu">
-                        <li>
-                            <button id="close-menu" aria-expanded="true" aria-controls="menu">
-                                <img src="../images/close_icon.svg" alt="exit icon" />
-                            </button>
-                        </li>
-
-                        <li role="menuitem">
-                            <a href="about_page.html" data-translate="nav_about"></a>
-                        </li>
-                        <li role="menuitem" class="active">
-                            <a href="services_page.html" class="active" data-translate="nav_services"></a>
-                        </li>
-                        <li role="menuitem">
-                            <a href="team_page.html" data-translate="nav_team"></a>
-                        </li>
-                        <li role="menuitem">
-                            <a href="publications_page.html" data-translate="nav_publications"></a>
-                        </li>
-                        <li role="menuitem">
-                            <a href="contact_page.html" data-translate="nav_contact"></a>
-                        </li>
-                    </ul>
-                </nav>
-            </header>
-
-            <div class="services">
-                <h2 data-translate="services_title"></h2>
-
-                <div class="services_list">
-
-                    <div class="services_list__element">
-                        <img src="../images/services_icons/ecommerce.svg" alt="ecommerce" />
-                        <h3><a href="service_entry.html?id=ecommerce" data-translate="service_it_ecommerce"></a></h3>
-                        <p data-translate="service_it_ecommerce_text"></p>
+    <body>
+        <div class="container intro_block">
+            <div class="content">
+                <header class="header" data-theme="dark">
+                    <div class="logo">
+                        <a href="../index.html" class="logo__link" data-attr="aria-label" data-translate="logo_link">
+                            <img src="../images/header/dark_theme_logo.svg" alt="our logo" />
+                            <img src="../images/header/slash.svg" alt="" />
+                        </a>
+                        <h1 class="logo__page_name" data-translate="page_title"></h1>
                     </div>
 
-                    <div class="services_list__element">
-                        <img src="../images/services_icons/support.svg" alt="support" />
-                        <h3><a href="service_entry.html?id=legal_support" data-translate="service_legal_support"></a>
-                        </h3>
-                        <p data-translate="service_legal_support_text"></p>
+                    <div class="settings_and_contacts">
+                        <ul class="settings_and_contacts__lang">
+                            <li><button type="button" data-lang="uk">УК</button></li>
+                            <li><button type="button" data-lang="es">ES</button></li>
+                            <li><button type="button" data-lang="en">EN</button></li>
+                        </ul>
+
+                        <p class="settings_and_contacts__address" data-translate="address"></p>
+
+                        <a href="tel:0800211927" class="settings_and_contacts__phone" data-translate="phone"></a>
+
+                        <a href="https://www.facebook.com/" class="settings_and_contacts__image" aria-label="facebook">
+                            <img src="../images/header/facebook.svg" alt="facebook" class="default_img" />
+                            <img src="../images/header/facebook__active.svg" alt="facebook" class="hover_img" />
+                        </a>
                     </div>
 
-                    <div class="services_list__element">
-                        <img src="../images/services_icons/corporate.svg" alt="corporate" />
-                        <h3><a href="service_entry.html?id=corporate_structuring"
-                                data-translate="service_corporate_structuring"></a></h3>
-                        <p data-translate="service_corporate_structuring_text"></p>
-                    </div>
+                    <nav>
+                        <button
+                            id="open-menu"
+                            aria-expanded="false"
+                            aria-controls="menu"
+                            data-attr="aria-label"
+                            data-translate="open_menu_btn"
+                        >
+                            <img src="../images/header/dark_theme_menu.svg" alt="" />
+                        </button>
+                        <div id="shade" class="shade invisible"></div>
 
-                    <div class="services_list__element">
-                        <img src="../images/services_icons/trust.svg" alt="trust" />
-                        <h3><a href="service_entry.html?id=contract_relations"
-                                data-translate="service_contract_relations"></a></h3>
-                        <p data-translate="service_contract_relations_text"></p>
-                    </div>
+                        <ul id="menu">
+                            <li>
+                                <button
+                                    id="close-menu"
+                                    aria-expanded="false"
+                                    aria-controls="menu"
+                                    data-attr="aria-label"
+                                    data-translate="close_menu_btn"
+                                >
+                                    <img src="../images/close_icon.svg" alt="" />
+                                </button>
+                            </li>
 
-                    <div class="services_list__element">
-                        <img src="../images/services_icons/protection.svg" alt="protection" />
-                        <h3><a href="service_entry.html?id=business_protection"
-                                data-translate="service_business_protection"></a>
-                        </h3>
-                        <p data-translate="service_business_protection_text"></p>
-                    </div>
+                            <li>
+                                <a href="about_page.html" data-translate="nav_about"></a>
+                            </li>
+                            <li class="active">
+                                <a href="services_page.html" class="active" data-translate="nav_services"></a>
+                            </li>
+                            <li>
+                                <a href="team_page.html" data-translate="nav_team"></a>
+                            </li>
+                            <li>
+                                <a href="publications_page.html" data-translate="nav_publications"></a>
+                            </li>
+                            <li>
+                                <a href="contact_page.html" data-translate="nav_contact"></a>
+                            </li>
+                        </ul>
+                    </nav>
+                </header>
 
-                    <div class="services_list__element">
-                        <img src="../images/services_icons/court.svg" alt="court" />
-                        <h3><a href="service_entry.html?id=judicial_representation"
-                                data-translate="service_judicial_representation"></a>
-                        </h3>
-                        <p data-translate="service_judicial_representation_text"></p>
-                    </div>
+                <div class="services">
+                    <h2 data-translate="services_title"></h2>
 
+                    <div class="services_list">
+                        <div class="services_list__element">
+                            <img src="../images/services_icons/ecommerce.svg" alt="ecommerce" />
+                            <h3>
+                                <a href="service_entry.html?id=ecommerce" data-translate="service_it_ecommerce"></a>
+                            </h3>
+                            <p data-translate="service_it_ecommerce_text"></p>
+                        </div>
+
+                        <div class="services_list__element">
+                            <img src="../images/services_icons/support.svg" alt="support" />
+                            <h3>
+                                <a
+                                    href="service_entry.html?id=legal_support"
+                                    data-translate="service_legal_support"
+                                ></a>
+                            </h3>
+                            <p data-translate="service_legal_support_text"></p>
+                        </div>
+
+                        <div class="services_list__element">
+                            <img src="../images/services_icons/corporate.svg" alt="corporate" />
+                            <h3>
+                                <a
+                                    href="service_entry.html?id=corporate_structuring"
+                                    data-translate="service_corporate_structuring"
+                                ></a>
+                            </h3>
+                            <p data-translate="service_corporate_structuring_text"></p>
+                        </div>
+
+                        <div class="services_list__element">
+                            <img src="../images/services_icons/trust.svg" alt="trust" />
+                            <h3>
+                                <a
+                                    href="service_entry.html?id=contract_relations"
+                                    data-translate="service_contract_relations"
+                                ></a>
+                            </h3>
+                            <p data-translate="service_contract_relations_text"></p>
+                        </div>
+
+                        <div class="services_list__element">
+                            <img src="../images/services_icons/protection.svg" alt="protection" />
+                            <h3>
+                                <a
+                                    href="service_entry.html?id=business_protection"
+                                    data-translate="service_business_protection"
+                                ></a>
+                            </h3>
+                            <p data-translate="service_business_protection_text"></p>
+                        </div>
+
+                        <div class="services_list__element">
+                            <img src="../images/services_icons/court.svg" alt="court" />
+                            <h3>
+                                <a
+                                    href="service_entry.html?id=judicial_representation"
+                                    data-translate="service_judicial_representation"
+                                ></a>
+                            </h3>
+                            <p data-translate="service_judicial_representation_text"></p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
-    
-    <div class="container">
-        <div class="content partners">
-            <h3 data-translate="partners_title"></h3>
-            <div class="photo_collage">
-                <img src="../images/partners/Hillel.jpg" alt="Hillel" />
-                <img src="../images/partners/WannaBiz.jpg" alt="WannaBiz" />
-                <img src="../images/partners/Tapgerine.jpg" alt="Tapgerine" />
-                <img src="../images/partners/3DLook.jpg" alt="3DLook" />
-                <img src="../images/partners/Orangear.jpg" alt="Orangear" />
-                <img src="../images/partners/Adteligent.jpg" alt="Adteligent" />
-                <img src="../images/partners/Clickky.jpg" alt="Clickky" />
-                <img src="../images/partners/EcoLeasing.jpg" alt="EcoLeasing" />
-                <img src="../images/partners/InfraTek.jpg" alt="InfraTek" />
-                <img src="../images/partners/CityPark.jpg" alt="CityPark" />
-                <img src="../images/partners/ArtPrint.jpg" alt="ArtPrint" />
-                <img src="../images/partners/UltimateCard.jpg" alt="UltimateCard" />
-            </div>
-        </div>
-    </div>
 
-    <footer class="container">
-        <div class="content footer">
-            <div class="contacts_and_address">
-                <p class="contacts_and_address__address">
-                    <span data-translate="footer_address"></span>
-                    <a href="https://www.google.com/maps?q=вул.+Мечникова+14%2F1+Київ" target="_blank"
-                        data-translate="footer__map_link"></a>
-                </p>
-                <div class="contacts_and_address__contacts">
-                    <a href="https://www.facebook.com/p/HL-Legal-100057503766728/" class="facebook-img"
-                        aria-label="facebook">
-                        <img src="../images/facebook.svg" alt="facebook" class="default-img" />
-                        <img src="../images/facebook__active.svg" alt="facebook" class="hover-img" />
-                    </a>
-                    <a href="tel:0800211927" class="phone" data-translate="footer_phone"></a>
-                    <a href="mailto:contact@forstudy.space" class="email" data-translate="footer_email"></a>
+        <div class="container">
+            <div class="content partners">
+                <h3 data-translate="partners_title"></h3>
+                <div class="photo_collage">
+                    <img src="../images/partners/Hillel.jpg" alt="Hillel" />
+                    <img src="../images/partners/WannaBiz.jpg" alt="WannaBiz" />
+                    <img src="../images/partners/Tapgerine.jpg" alt="Tapgerine" />
+                    <img src="../images/partners/3DLook.jpg" alt="3DLook" />
+                    <img src="../images/partners/Orangear.jpg" alt="Orangear" />
+                    <img src="../images/partners/Adteligent.jpg" alt="Adteligent" />
+                    <img src="../images/partners/Clickky.jpg" alt="Clickky" />
+                    <img src="../images/partners/EcoLeasing.jpg" alt="EcoLeasing" />
+                    <img src="../images/partners/InfraTek.jpg" alt="InfraTek" />
+                    <img src="../images/partners/CityPark.jpg" alt="CityPark" />
+                    <img src="../images/partners/ArtPrint.jpg" alt="ArtPrint" />
+                    <img src="../images/partners/UltimateCard.jpg" alt="UltimateCard" />
                 </div>
             </div>
-
-            <p class="copyright" data-translate="footer_copyright"></p>
         </div>
-    </footer>
 
-    <script src="../js/header.js"></script>
-    <script src="../js/translation.js"></script>
-    <script>
-        const pageCategory = "static";
-        const pageName = "services";
-        const componentsList = ["header", "services", "partners", "footer"]
-    </script>
-</body>
+        <footer class="container">
+            <div class="content footer">
+                <div class="contacts_and_address">
+                    <p class="contacts_and_address__address">
+                        <span data-translate="footer_address"></span>
+                        <a
+                            href="https://www.google.com/maps?q=вул.+Мечникова+14%2F1+Київ"
+                            target="_blank"
+                            data-translate="footer__map_link"
+                        ></a>
+                    </p>
+                    <div class="contacts_and_address__contacts">
+                        <a href="https://www.facebook.com/" class="facebook_img" aria-label="facebook">
+                            <img src="../images/facebook.svg" alt="facebook" class="default_img" />
+                            <img src="../images/facebook__active.svg" alt="facebook" class="hover_img" />
+                        </a>
+                        <a href="tel:0800211927" class="phone" data-translate="footer_phone"></a>
+                        <a href="mailto:office@hlegal.example" class="email" data-translate="footer_email"></a>
+                    </div>
+                </div>
 
+                <div class="copyright">
+                    <p data-translate="footer_copyright"></p>
+                    <p class="copyright__note" data-translate="footer_disclaimer"></p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="../js/header.js"></script>
+        <script src="../js/translation.js"></script>
+        <script>
+            const pageCategory = "static";
+            const pageName = "services";
+            const componentsList = ["header", "services", "partners", "footer"];
+        </script>
+    </body>
 </html>

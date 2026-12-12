@@ -1,6 +1,6 @@
-@use "sass:map";
+@use 'sass:map';
 
-$breakpoints_list: (
+$breakpoints-list: (
     desktop-hd: 1920px,
     desktop-sd: 1440px,
     tablet-hd: 1024px,
@@ -8,16 +8,14 @@ $breakpoints_list: (
 );
 
 @mixin breakpoint($breakpoint) {
-    $value: map.get($breakpoints_list, $breakpoint);
+    $value: map.get($breakpoints-list, $breakpoint);
 
-    @if $value !=null {
+    @if $value {
         @media (max-width: $value) {
             @content;
         }
-    }
-
-    @else {
-        @warn "Breakpoint `#{$breakpoint}` not found in \$breakpoints_list map.";
+    } @else {
+        @warn "Breakpoint `#{$breakpoint}` not found in \$breakpoints-list map.";
     }
 }
 

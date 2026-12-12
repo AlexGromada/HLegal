@@ -4,9 +4,8 @@
 @use '../common/mixins' as *;
 @use '../common/variables' as *;
 
-
 @use '../components/header';
-@use '../components/form.scss';
+@use '../components/form';
 @use '../components/footer';
 
 .contact {
@@ -44,7 +43,6 @@
         .email {
             font-size: 21px;
             line-height: 30px;
-
         }
 
         .facebook_link {
@@ -69,18 +67,16 @@
             &:hover {
                 color: $accent;
 
-                .hover-img {
+                .hover_img {
                     opacity: 1;
                 }
 
-                .default-img {
+                .default_img {
                     opacity: 0;
                 }
             }
         }
     }
-
-
 
     @include breakpoint('desktop-hd') {
         padding: 60px 180px;

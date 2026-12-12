@@ -4,7 +4,6 @@
 @use '../common/mixins' as *;
 @use '../common/variables' as *;
 
-
 @use '../components/header';
 @use '../components/footer';
 @use '../components/publications' as publications;
@@ -32,7 +31,7 @@ body {
                 padding: 2px;
 
                 p {
-                    padding: 8px 30px 10px 30px;
+                    padding: 8px 30px 10px;
                     box-sizing: border-box;
                     border-radius: 10px;
 
@@ -50,7 +49,7 @@ body {
                 }
 
                 &::before {
-                    content: "";
+                    content: '';
                     position: absolute;
                     top: 2px;
                     left: 2px;
@@ -67,8 +66,8 @@ body {
                 grid-template-columns: repeat(3, 1fr);
                 gap: 30px;
 
-                &>.list_item {
-                    @include publications.publications_list__item;
+                & > .list_item {
+                    @include publications.publications-list-item;
                 }
             }
 
@@ -80,8 +79,8 @@ body {
                 justify-content: center;
                 gap: 30px;
 
-                &>.list_item {
-                    @include publications.publications_list__item;
+                & > .list_item {
+                    @include publications.publications-list-item;
 
                     img,
                     hr {
@@ -112,25 +111,23 @@ body {
             }
 
             .shortened_list {
-                &> :nth-child(n+7) {
-                    display: none
+                & > :nth-child(n + 7) {
+                    display: none;
                 }
             }
 
             .full_list {
-                &>* {
-                    display: block
+                & > * {
+                    display: block;
                 }
             }
 
             .button {
-                @include blue_button;
+                @include blue-button;
                 display: block;
                 margin: 0 auto;
             }
         }
-
-
 
         @include breakpoint('desktop-hd') {
             .publications {

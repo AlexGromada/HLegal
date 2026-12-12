@@ -4,7 +4,6 @@
 @use '../common/mixins' as *;
 @use '../common/variables' as *;
 
-
 @use '../components/header';
 @use '../components/footer';
 
@@ -25,7 +24,6 @@
         padding: 60px 160px;
 
         &__element {
-
             .photo {
                 width: 100%;
                 object-fit: cover;
@@ -36,7 +34,6 @@
             .personal_page__link {
                 display: flex;
                 justify-content: space-between;
-
 
                 h4 {
                     @extend %h4-regular;
@@ -68,21 +65,20 @@
                     }
                 }
 
-
                 &:hover {
                     h4 {
                         color: $accent;
                     }
 
-                    .arrow_button{
+                    .arrow_button {
                         background-color: $grey-bg-alt;
                     }
 
-                    .hover-img {
+                    .hover_img {
                         opacity: 1;
                     }
 
-                    .default-img {
+                    .default_img {
                         opacity: 0;
                     }
                 }
@@ -90,15 +86,13 @@
         }
     }
 
-
-
     @include breakpoint('desktop-hd') {
         &__title {
             padding: 0 180px;
         }
 
         .team_list {
-            padding: 60px 60px;
+            padding: 60px;
         }
     }
 
@@ -129,5 +123,4 @@
             grid-template-rows: repeat(6, 1fr);
         }
     }
-    
 }

@@ -4,7 +4,6 @@
 @use '../common/mixins' as *;
 @use '../common/variables' as *;
 
-
 @use '../components/header';
 @use '../components/footer';
 
@@ -32,9 +31,8 @@
         .name {
             @include hero(regular);
             @include gradient-text($gradient-red-text);
-            margin-bottom: 15px
+            margin-bottom: 15px;
         }
-
 
         .role_and_contacts {
             display: flex;
@@ -64,7 +62,6 @@
         }
     }
 
-
     hr {
         height: 4px;
         width: 100%;
@@ -74,8 +71,6 @@
         margin-bottom: 30px;
     }
 
-
-
     .detailed_info {
         grid-column: 2 / 3;
         grid-row: 2 / 3;
@@ -84,10 +79,9 @@
             @extend %paragraph-regular;
             margin-bottom: 30px;
 
-            &[data-translate="bio_part1"] {
+            &[data-translate='bio_part1'] {
                 margin-bottom: 20px;
             }
-
         }
 
         h3 {
@@ -98,13 +92,11 @@
         }
     }
 
-
-
-    @include breakpoint("desktop-hd") {
+    @include breakpoint('desktop-hd') {
         padding: 60px 150px;
     }
 
-    @include breakpoint("desktop-sd") {
+    @include breakpoint('desktop-sd') {
         padding: 60px;
 
         img {
@@ -127,8 +119,7 @@
         }
     }
 
-
-    @include breakpoint("tablet-hd") {
+    @include breakpoint('tablet-hd') {
         gap: 30px;
 
         img {
@@ -151,7 +142,7 @@
         }
     }
 
-    @include breakpoint("tablet-sd") {
+    @include breakpoint('tablet-sd') {
         padding: 30px;
         grid-template-columns: 1fr;
         grid-template-rows: repeat(3, auto);
@@ -170,7 +161,7 @@
         }
 
         .detailed_info {
-            grid-column:  1 / 2;
+            grid-column: 1 / 2;
             grid-row: 3 / 4;
         }
     }

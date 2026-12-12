@@ -4,9 +4,8 @@
 @use '../common/mixins' as *;
 @use '../common/variables' as *;
 
-
 @use '../components/header';
-@use '../components/intro_block.scss';
+@use '../components/intro_block';
 @use '../components/services';
 @use '../components/partners';
 @use '../components/footer';

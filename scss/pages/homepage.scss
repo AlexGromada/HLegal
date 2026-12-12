@@ -4,9 +4,8 @@
 @use '../common/mixins' as *;
 @use '../common/variables' as *;
 
-
 @use '../components/header';
-@use '../components/intro_block.scss';
+@use '../components/intro_block';
 @use '../components/services';
 @use '../components/partners';
 @use '../components/publications';
@@ -22,14 +21,14 @@ body {
             overflow: hidden;
 
             &::after {
-                content: "";
+                content: '';
                 position: absolute;
                 top: 0;
                 left: 50%;
                 transform: translateX(-50%);
                 width: 873px;
                 height: 1000px;
-                background-image: url("../../images/homepage/logo_homepage.svg");
+                background-image: url('../../images/homepage/logo_homepage.svg');
                 background-repeat: no-repeat;
                 background-size: contain;
                 background-position: center;
@@ -46,7 +45,7 @@ body {
             }
 
             .scroll_button {
-                margin: 0 auto 30px auto;
+                margin: 0 auto 30px;
                 width: 42px;
                 height: 42px;
                 position: relative;
@@ -58,7 +57,6 @@ body {
                 @extend %image-change-on-hover;
             }
         }
-
 
         &__qualities {
             margin: 0 auto;
@@ -97,7 +95,7 @@ body {
                 padding: 73px 0 73px 60px;
                 height: 303px;
                 box-sizing: border-box;
-                border-left: 4px solid #FFFFFF4D;
+                border-left: 4px solid #ffffff4d;
                 color: white;
 
                 .title {
@@ -117,18 +115,34 @@ body {
         padding: 0 160px;
         background-color: white;
 
+        &__viewport {
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+
+        &__track {
+            display: flex;
+            gap: 30px;
+            transition: transform 0.6s ease;
+            touch-action: pan-y;
+
+            @media (prefers-reduced-motion: reduce) {
+                transition: none;
+            }
+        }
+
         .slider_content {
+            flex: 0 0 100%;
+            min-width: 0; // a long word must not stretch the slide wider than the slider
             background-color: $grey-bg;
             display: flex;
             align-items: stretch;
-            overflow: hidden;
-            margin-bottom: 30px;
             border-radius: 12px;
             overflow: hidden;
-            
+
             img {
                 width: 400px;
-                height: 298px;
+                min-height: 298px;
                 object-fit: cover;
             }
 
@@ -155,6 +169,10 @@ body {
                     @include hero(regular);
                     margin-bottom: 30px;
                     @include gradient-text($gradient-red-text);
+                    // long words (uk/es on phones) must wrap instead of being cut off:
+                    // hyphens uses the page language from <html lang>, overflow-wrap is the fallback
+                    hyphens: auto;
+                    overflow-wrap: anywhere;
                 }
 
                 &__name {
@@ -170,31 +188,34 @@ body {
             }
         }
 
-
-        .slider-dots {
-            width: 78px;
-            margin: 0 auto 60px auto;
+        &__dots {
+            width: fit-content;
+            margin: 0 auto 60px;
             display: flex;
-            justify-content: space-between;
+            gap: 15px;
 
             .dot {
+                @include button-reset;
+                display: block;
                 width: 16px;
                 height: 16px;
                 border-radius: 50%;
                 background-color: $active-regular;
-                opacity: 20%;
+                opacity: 0.2;
+                @include ease-color-change;
 
-            }
+                &:hover {
+                    opacity: 0.5;
+                }
 
-            .active {
-                opacity: 100%;
+                &.active {
+                    opacity: 1;
+                }
             }
         }
     }
 
-
     @include breakpoint('desktop-hd') {
-
         .intro_block {
             &__splash {
                 &::after {
@@ -219,15 +240,14 @@ body {
         .slider {
             padding: 0 60px;
             background-color: white;
-            
+
             .slider_content {
-                img{
-                    height: 344px;
+                img {
+                    min-height: 344px;
                 }
             }
         }
     }
-
 
     @include breakpoint('desktop-sd') {
         .intro_block {
@@ -255,16 +275,14 @@ body {
 
         .slider {
             .slider_content {
-                img{
-                    height: 528px;
+                img {
+                    min-height: 528px;
                 }
             }
         }
     }
 
-
     @include breakpoint('tablet-hd') {
-
         .intro_block {
             &__splash {
                 &::after {
@@ -315,7 +333,7 @@ body {
                     padding-top: 60px;
                     padding-left: 0;
                     border-left: none;
-                    border-top: 4px solid #FFFFFF4D;
+                    border-top: 4px solid #ffffff4d;
                 }
             }
         }
@@ -326,13 +344,13 @@ body {
                 flex-direction: column;
 
                 img {
+                    min-height: 0;
                     height: 500px;
                     width: 100%;
                 }
             }
         }
     }
-
 
     @include breakpoint('tablet-sd') {
         .intro_block {
@@ -350,7 +368,7 @@ body {
             }
 
             &__qualities {
-                padding: 30px 30px;
+                padding: 30px;
                 padding-bottom: 0;
 
                 .experience_list {
@@ -369,11 +387,9 @@ body {
                     padding: 0;
                     padding-top: 30px;
 
-
                     .title {
                         @include h2(mobile);
                     }
-
                 }
             }
         }
